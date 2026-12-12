@@ -1,0 +1,3098 @@
+{
+  "books": [
+    {
+      "id": "fiqh-1",
+      "title": "Tas-heelul Fiqh Level 1",
+      "subject": "Fiqh",
+      "grade": 1,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 46,
+      "isbn": "1-919942-01-7"
+    },
+    {
+      "id": "fiqh-2",
+      "title": "Tas-heelul Fiqh Level 2",
+      "subject": "Fiqh",
+      "grade": 2,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 42,
+      "isbn": "1-919942-06-8"
+    },
+    {
+      "id": "fiqh-3",
+      "title": "Tas-heelul Fiqh Level 3",
+      "subject": "Fiqh",
+      "grade": 3,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 48,
+      "isbn": "1-919942-11-4"
+    },
+    {
+      "id": "fiqh-4",
+      "title": "Tas-heelul Fiqh Level 4",
+      "subject": "Fiqh",
+      "grade": 4,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 46,
+      "isbn": "1-919942-16-5"
+    },
+    {
+      "id": "fiqh-5",
+      "title": "Tas-heelul Fiqh Level 5",
+      "subject": "Fiqh",
+      "grade": 5,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 81,
+      "isbn": "1-919942-21-1"
+    },
+    {
+      "id": "fiqh-6",
+      "title": "Tas-heelul Fiqh Level 6",
+      "subject": "Fiqh",
+      "grade": 6,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 204,
+      "isbn": "1-919942-27-0"
+    },
+    {
+      "id": "fiqh-7",
+      "title": "Tas-heelul Fiqh Level 7",
+      "subject": "Fiqh",
+      "grade": 7,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 190,
+      "isbn": "978-1-919942-33-9"
+    },
+    {
+      "id": "fiqh-8",
+      "title": "Tas-heelul Fiqh Book 8",
+      "subject": "Fiqh",
+      "grade": 8,
+      "publisher": "Jamiatul Ulama Taalimi Board",
+      "pages": 202,
+      "isbn": "Shabaan 1418"
+    },
+    {
+      "id": "fiqh-9",
+      "title": "Tas-heelul Fiqh Book 9",
+      "subject": "Fiqh",
+      "grade": 9,
+      "publisher": "Jamiatul Ulama Taalimi Board",
+      "pages": 224,
+      "isbn": "Shabaan 1419"
+    },
+    {
+      "id": "fiqh-10",
+      "title": "Tas-heelul Fiqh Book 10",
+      "subject": "Fiqh",
+      "grade": 10,
+      "publisher": "Jamiatul Ulama Taalimi Board",
+      "pages": 194,
+      "isbn": "Trade & Finance"
+    },
+    {
+      "id": "fiqh-11",
+      "title": "Tas-heelul Fiqh Book 11",
+      "subject": "Fiqh",
+      "grade": 11,
+      "publisher": "Jamiatul Ulama Taalimi Board",
+      "pages": 86,
+      "isbn": "Jamaa'ah & Masjid"
+    },
+    {
+      "id": "fiqh-12",
+      "title": "Tas-heelul Fiqh Book 12",
+      "subject": "Fiqh",
+      "grade": 12,
+      "publisher": "Jamiatul Ulama Taalimi Board",
+      "pages": 191,
+      "isbn": "Faraa'idh & Proofs"
+    },
+    {
+      "id": "aqaaid-1",
+      "title": "Tas-heelul Aqaa-id Level 1",
+      "subject": "Aqaaid",
+      "grade": 1,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 48,
+      "isbn": "1-919942-02-5"
+    },
+    {
+      "id": "aqaaid-2",
+      "title": "Tas-heelul Aqaa-id Level 2",
+      "subject": "Aqaaid",
+      "grade": 2,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 58,
+      "isbn": "1-919942-07-6"
+    },
+    {
+      "id": "aqaaid-3",
+      "title": "Tas-heelul Aqaa-id Level 3",
+      "subject": "Aqaaid",
+      "grade": 3,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 29,
+      "isbn": "1-919942-12-2"
+    },
+    {
+      "id": "aqaaid-4",
+      "title": "Tas-heelul Aqaa-id Level 4",
+      "subject": "Aqaaid",
+      "grade": 4,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 38,
+      "isbn": "1-919942-17-3"
+    },
+    {
+      "id": "aqaaid-5",
+      "title": "Tas-heelul Aqaa-id Level 5",
+      "subject": "Aqaaid",
+      "grade": 5,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 36,
+      "isbn": "1-919942-22-X"
+    },
+    {
+      "id": "aqaaid-6",
+      "title": "Tas-heelul Aqaa-id Level 6",
+      "subject": "Aqaaid",
+      "grade": 6,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 106,
+      "isbn": "1-919942-28-9"
+    },
+    {
+      "id": "aqaaid-7",
+      "title": "Tas-heelul Aqaa-id Level 7",
+      "subject": "Aqaaid",
+      "grade": 7,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 90,
+      "isbn": "978-1-919942-34-6"
+    },
+    {
+      "id": "aqaaid-8",
+      "title": "Tas-heelul Aqaa-id Book 8",
+      "subject": "Aqaaid",
+      "grade": 8,
+      "publisher": "Jamiatul Ulama Taalimi Board",
+      "pages": 43,
+      "isbn": "Shabaan 1418"
+    },
+    {
+      "id": "aqaaid-9",
+      "title": "Tas-heelul Aqaa-id Book 9",
+      "subject": "Aqaaid",
+      "grade": 9,
+      "publisher": "Jamiatul Ulama Taalimi Board",
+      "pages": 39,
+      "isbn": "Taalimi Board"
+    },
+    {
+      "id": "aqaaid-10",
+      "title": "Tas-heelul Aqaa-id Book 10",
+      "subject": "Aqaaid",
+      "grade": 10,
+      "publisher": "Jamiatul Ulama Taalimi Board",
+      "pages": 68,
+      "isbn": "Sahabah & Khulafaa"
+    },
+    {
+      "id": "aqaaid-1112",
+      "title": "Tas-heelul Aqaa-id Books 11–12",
+      "subject": "Aqaaid",
+      "grade": 11,
+      "publisher": "Jamiatul Ulama Taalimi Board",
+      "pages": 126,
+      "isbn": "Books 11-12"
+    },
+    {
+      "id": "akhlaaq-1",
+      "title": "Tas-heelul Akhlaaq Level 1",
+      "subject": "Akhlaaq",
+      "grade": 1,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 22,
+      "isbn": "1-919942-05-X"
+    },
+    {
+      "id": "akhlaaq-2",
+      "title": "Tas-heelul Akhlaaq Level 2",
+      "subject": "Akhlaaq",
+      "grade": 2,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 36,
+      "isbn": "1-919942-10-6"
+    },
+    {
+      "id": "akhlaaq-3",
+      "title": "Tas-heelul Akhlaaq Level 3",
+      "subject": "Akhlaaq",
+      "grade": 3,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 34,
+      "isbn": "1-919942-15-7"
+    },
+    {
+      "id": "akhlaaq-4",
+      "title": "Tas-heelul Akhlaaq Level 4",
+      "subject": "Akhlaaq",
+      "grade": 4,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 42,
+      "isbn": "1-919942-20-3"
+    },
+    {
+      "id": "akhlaaq-5",
+      "title": "Tas-heelul Akhlaaq Level 5",
+      "subject": "Akhlaaq",
+      "grade": 5,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 37,
+      "isbn": "1-919942-20-3"
+    },
+    {
+      "id": "akhlaaq-6",
+      "title": "Tas-heelul Akhlaaq Level 6",
+      "subject": "Akhlaaq",
+      "grade": 6,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 30,
+      "isbn": "1-919942-32-7"
+    },
+    {
+      "id": "history-2",
+      "title": "Tas-heelut Taa-reekh Level 2",
+      "subject": "Seerah",
+      "grade": 2,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 44,
+      "isbn": "1-919942-08-4"
+    },
+    {
+      "id": "history-3",
+      "title": "Tas-heelut Taa-reekh Level 3",
+      "subject": "Seerah",
+      "grade": 3,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 43,
+      "isbn": "1-919942-13-0"
+    },
+    {
+      "id": "history-4",
+      "title": "Tas-heelut Taa-reekh Level 4",
+      "subject": "Seerah",
+      "grade": 4,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 66,
+      "isbn": "1-919942-18-1"
+    },
+    {
+      "id": "history-5",
+      "title": "Tas-heelut Taa-reekh Level 5",
+      "subject": "Seerah",
+      "grade": 5,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 89,
+      "isbn": "1-919942-23-8"
+    },
+    {
+      "id": "seerah-kzn-5",
+      "title": "Seerah of Hadhrat Muhammad ﷺ (Gr 5)",
+      "subject": "Seerah",
+      "grade": 5,
+      "publisher": "Jamiatul Ulama (KZN) Ta'limi Board",
+      "pages": 72,
+      "isbn": "7th Ed. 1439"
+    },
+    {
+      "id": "history-6",
+      "title": "Tas-heelut Taa-reekh Level 6",
+      "subject": "Seerah",
+      "grade": 6,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 168,
+      "isbn": "1-919942-26-2"
+    },
+    {
+      "id": "history-7",
+      "title": "Tas-heelut Taa-reekh Level 7",
+      "subject": "Seerah",
+      "grade": 7,
+      "publisher": "Jamiatul Ulama SA (JUT)",
+      "pages": 216,
+      "isbn": "978-1-919942-35-3"
+    },
+    {
+      "id": "history-8",
+      "title": "Tas-heelut Taa-reekh Book 8",
+      "subject": "Seerah",
+      "grade": 8,
+      "publisher": "Jamiatul Ulama Taalimi Board",
+      "pages": 240,
+      "isbn": "Shabaan 1418"
+    },
+    {
+      "id": "history-9",
+      "title": "Tas-heelut Taa-reekh Book 9",
+      "subject": "Seerah",
+      "grade": 9,
+      "publisher": "Jamiatul Ulama Taalimi Board",
+      "pages": 124,
+      "isbn": "Shabaan 1419"
+    },
+    {
+      "id": "history-10",
+      "title": "Tas-heelut Taa-reekh Book 10",
+      "subject": "Seerah",
+      "grade": 10,
+      "publisher": "Jamiatul Ulama Taalimi Board",
+      "pages": 72,
+      "isbn": "Umayyads"
+    },
+    {
+      "id": "history-1112",
+      "title": "Tas-heelut Taa-reekh Books 11–12",
+      "subject": "Seerah",
+      "grade": 11,
+      "publisher": "Jamiatul Ulama Taalimi Board",
+      "pages": 172,
+      "isbn": "Incl. Islam in SA"
+    },
+    {
+      "id": "quran-1",
+      "title": "Towards Reading The Qur'an Part 1",
+      "subject": "Quran",
+      "grade": 1,
+      "publisher": "Lenasia Muslim Association",
+      "pages": 86,
+      "isbn": "LMA"
+    },
+    {
+      "id": "quran-2",
+      "title": "Towards Reading The Qur'an Part 2",
+      "subject": "Quran",
+      "grade": 2,
+      "publisher": "Lenasia Muslim Association",
+      "pages": 66,
+      "isbn": "LMA 2015"
+    },
+    {
+      "id": "duroos-8",
+      "title": "Tas-heel Duroosil Quraan Book 8",
+      "subject": "Quran",
+      "grade": 8,
+      "publisher": "Jamiatul Ulama Taalimi Board",
+      "pages": 84,
+      "isbn": "13 Salaah Surahs"
+    },
+    {
+      "id": "duroos-9",
+      "title": "Tas-heel Duroosil Quraan Book 9",
+      "subject": "Quran",
+      "grade": 9,
+      "publisher": "Jamiatul Ulama Taalimi Board",
+      "pages": 86,
+      "isbn": "10 Short Surahs"
+    },
+    {
+      "id": "mushaf-13",
+      "title": "13-Line Big Font Indo-Pak Mushaf",
+      "subject": "Quran",
+      "grade": 1,
+      "publisher": "South African Standard 13-Line",
+      "pages": 847,
+      "isbn": "Indo-Pak Script"
+    },
+    {
+      "id": "essential-duas",
+      "title": "Essential Duas for Muslims (Gr 1–7)",
+      "subject": "Duas",
+      "grade": 1,
+      "publisher": "Jamiatul Ulama (KZN) Ta'limi Board",
+      "pages": 92,
+      "isbn": "95 Duas + 99 Names"
+    },
+    {
+      "id": "tasheel-duas",
+      "title": "Tas-heelud Du'aa (Grades 1–10)",
+      "subject": "Duas",
+      "grade": 1,
+      "publisher": "Jamiatul Ulama SA",
+      "pages": 130,
+      "isbn": "Grades 1-10"
+    },
+    {
+      "id": "b48",
+      "title": "Tas-heelut Taa-reekh Level 1",
+      "subject": "Seerah",
+      "grade": "Grade 1",
+      "publisher": "Jamiatul Ulama Taalimi Board (JUT)",
+      "pages": 54,
+      "isbn": "1-919942-03-3"
+    }
+  ],
+  "modules": [
+    {
+      "id": "wudhu",
+      "title": "Wudhu (Ablution)",
+      "subject": "Fiqh",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "summary": "Complete Hanafi guide to Wudhu consolidated across Tas-heelul Fiqh Levels 1–5 & 7, covering all 12 core areas from Faraaidh and Sunnahs to adult masaail and Masah on Khuffain.",
+      "keywords": [
+        "wudhu",
+        "wudu",
+        "ablution",
+        "tahaarah",
+        "faraaidh",
+        "sunnah",
+        "khuffain",
+        "masah",
+        "breakers",
+        "mazoor"
+      ],
+      "sections": [
+        {
+          "num": 1,
+          "heading": "Definition & Importance of Wudhu",
+          "cite": "Tas-heelul Fiqh L3 pp. 12, 24; L5 pp. 20–21",
+          "points": [
+            "Wudhu is the prescribed ritual washing of specific limbs to lift lesser impurity (Hadath-e-Asghar).",
+            "Hadith (Ahmad): \"The key to Jannah is salaah, and the key to salaah is purity.\" (Fiqh L3 p. 24)",
+            "Hadith (Bukhaaree & Muslim): \"He who makes wudhu and does it perfectly, his sins fall off his body, even from under his fingernails.\" (Fiqh L3 p. 12)"
+          ]
+        },
+        {
+          "num": 2,
+          "heading": "When Wudhu Is Necessary & Mustahab",
+          "cite": "Tas-heelul Fiqh L3 pp. 24–27; L5 pp. 32–37",
+          "points": [
+            "Necessary (Fardh/Waajib) for 4 acts: (1) Performing Salaah, (2) Touching or holding the Qur'aan, (3) Performing Sajdah Tilaawah, (4) Performing Tawaaf of the Ka'bah. (Fiqh L3 p. 25; L5 p. 33)",
+            "Mustahab on 11 occasions including before sleeping, after waking, renewing wudhu for each Salaah, after ghusl of a deceased, before visiting the Masjid, and when angry. (Fiqh L5 pp. 36–37)"
+          ]
+        },
+        {
+          "num": 3,
+          "heading": "The 4 Faraaidh (Compulsory Acts) of Wudhu",
+          "cite": "Tas-heelul Fiqh L3 pp. 8–11; L5 pp. 22–23 (Surah Al-Maa'idah 5:6)",
+          "points": [
+            "1. Wash the entire face once — from hairline of the forehead to below the chin, and from earlobe to earlobe.",
+            "2. Wash both arms including the elbows once.",
+            "3. Perform Masah (wiping with wet hands) over at least one-quarter (1/4) of the head once.",
+            "4. Wash both feet including the ankles once. (Missing even a hair's breadth renders Wudhu invalid.)"
+          ]
+        },
+        {
+          "num": 4,
+          "heading": "The 13 Sunnah Acts of Wudhu",
+          "cite": "Tas-heelul Fiqh L3 pp. 12–15; L5 pp. 24–25",
+          "points": [
+            "1. Make Niyyah (intention). 2. Recite Bismillaah. 3. Wash both hands up to the wrists 3×. 4. Use the Miswaak (70× reward in Salaah, Fiqh L5 p. 18).",
+            "5. Gargle the mouth 3×. 6. Rinse the nostrils 3×. 7. Make Khilaal (combing wet fingers) of the beard. 8. Make Khilaal of fingers and toes.",
+            "9. Wash each limb 3×. 10. Masah of the entire head once. 11. Masah of both ears once. 12. Maintain the Sunnah sequence (Tarteeb). 13. Wash continuously before the previous limb dries (Muwaalaat)."
+          ]
+        },
+        {
+          "num": 5,
+          "heading": "Mustahabbaat (Desirable Acts) of Wudhu",
+          "cite": "Tas-heelul Fiqh L4 p. 8; L5 pp. 26–29",
+          "points": [
+            "Begin with the right limb before the left; perform Masah of the nape (neck); face the Qiblah; sit on a high, clean place to avoid splashes; perform Wudhu without another's help; drink leftover Wudhu water standing; recite the Duas before, during, and after Wudhu."
+          ]
+        },
+        {
+          "num": 6,
+          "heading": "Makroohaat (Disliked Acts) of Wudhu",
+          "cite": "Tas-heelul Fiqh L4 p. 12; L5 pp. 30–31",
+          "points": [
+            "Making Wudhu in a dirty place; wasting water or using too little; splashing water onto the face forcefully; cleaning the nose with the right hand; speaking of worldly matters unnecessarily; departing from the Sunnah sequence; washing more or fewer than 3 times intentionally."
+          ]
+        },
+        {
+          "num": 7,
+          "heading": "Things That Invalidate Wudhu (Nawaaqidhul Wudhu)",
+          "cite": "Tas-heelul Fiqh L3 pp. 20–23; L5 pp. 32–33; L7 pp. 38–43",
+          "points": [
+            "1. Passing urine, stool, or wind. 2. Flowing of blood, pus, or yellow fluid from any wound beyond the point of exit.",
+            "3. Vomiting a mouthful (food, water, clotted blood, or bile). 4. Sleeping lying down or leaning so that removing the support would cause one to fall.",
+            "5. Fainting, intoxication, or insanity. 6. Laughing aloud in a Salaah that has Ruku and Sajdah (breaks both Salaah and Wudhu in Hanafi Fiqh). 7. Spitting blood that is equal to or exceeds the saliva (>50%, Fiqh L7 p. 40)."
+          ]
+        },
+        {
+          "num": 8,
+          "heading": "Things That Do NOT Invalidate Wudhu",
+          "cite": "Tas-heelul Fiqh L5 pp. 34–35; L7 pp. 38–43",
+          "points": [
+            "Blood or pus that does not flow beyond the wound; vomiting less than a mouthful; crying or tears from emotion (without painful eye infection); sleeping while seated firmly without leaning; smiling silently in Salaah; clipping nails or cutting hair; mere doubt about whether Wudhu broke (certainty is not removed by doubt, Fiqh L7 p. 42)."
+          ]
+        },
+        {
+          "num": 9,
+          "heading": "Practical Step-by-Step Method of Wudhu",
+          "cite": "Tas-heelul Fiqh L3 pp. 16–19; L4 p. 4; L5 pp. 22–23",
+          "points": [
+            "1. Niyyah → 2. Bismillaah & Dua before Wudhu → 3. Wash hands to wrists 3× → 4. Miswaak → 5. Gargle 3× → 6. Clean nose with left hand 3× → 7. Wash face 3× → 8. Wash right then left arm including elbows 3× + Khilaal of fingers → 9. Masah of full head, ears & nape → 10. Wash right then left foot including ankles 3× + Khilaal of toes → 11. Recite Shahadah & Dua after Wudhu."
+          ]
+        },
+        {
+          "num": 10,
+          "heading": "Adult Masaail, Common Mistakes, Khuffain & Ma'zoor",
+          "cite": "Tas-heelul Fiqh L7 pp. 6–11, 22–23, 38–43",
+          "points": [
+            "Barriers: Waterproof nail polish, paint, dried dough/flour, or Tipp-Ex prevent water reaching the skin and invalidate Wudhu; tight rings must be moved so water reaches underneath.",
+            "Closing eyes or mouth tightly during face-washing is Makrooh Tahreemi if dry spots remain.",
+            "Masah on Khuffain (leather socks): Valid for 24 hours (Muqeem) / 72 hours (Musaafir) from the first break of Wudhu, provided socks are non-porous, opaque, stay up without tying, and durable for 3 Shar'ee miles (5.4 km). Ordinary cotton/nylon socks are not valid. (Fiqh L5 p. 54; L7 pp. 6–11)",
+            "Ma'zoor (Excused person with continuous discharge/bleeding): Once established over a full Salaah time, makes fresh Wudhu for each Salaah time; the specific excuse does not break Wudhu within that time. (Fiqh L7 pp. 22–23)"
+          ]
+        },
+        {
+          "num": 11,
+          "heading": "Relevant Wudhu Duas",
+          "cite": "Essential Duas Gr 3 #40–42 (pp. 35–36); Tas-heelud Du'aa",
+          "points": [
+            "Before Wudhu: بِسْمِ اللّٰهِ وَالْحَمْدُ لِلّٰهِ (Bismillaahi wal-hamdu lillaah).",
+            "Whilst making Wudhu: اَللّٰهُمَّ اغْفِرْ لِيْ ذَنْبِيْ وَوَسِّعْ لِيْ فِيْ دَارِيْ وَبَارِكْ لِيْ فِيْ رِزْقِيْ.",
+            "After Wudhu: Shahadah + اَللّٰهُمَّ اجْعَلْنِيْ مِنَ التَّوَّابِيْنَ وَاجْعَلْنِيْ مِنَ الْمُتَطَهِّرِيْنَ (All 8 doors of Jannah opened — Tirmizi)."
+          ]
+        },
+        {
+          "num": 12,
+          "heading": "Revision Checkpoints",
+          "cite": "Tas-heelul Fiqh L3, L5, L7 Worksheets",
+          "points": [
+            "Can you distinguish the 4 Faraaidh from the 13 Sunnahs?",
+            "Why is laughing aloud in Salaah a breaker of both Salaah and Wudhu in Hanafi Fiqh?",
+            "What are the 4 conditions for Masah on Khuffain, and when does the 24/72-hour clock start?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salaah",
+      "title": "Salaah (Ritual Prayer)",
+      "subject": "Fiqh",
+      "grades": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "summary": "Complete Hanafi Salaah module consolidated across Tas-heelul Fiqh Levels 2–9, 11 & 12 — conditions, 6 Faraaidh, 14 Waajibaat, Sajdatus Sahw, Makroohaat, Mufsidaat, Witr, Jumu'ah, Musaafir, and Jamaa'ah.",
+      "keywords": [
+        "salaah",
+        "salah",
+        "namaz",
+        "prayer",
+        "faraaidh",
+        "waajibaat",
+        "sahw",
+        "witr",
+        "jumuah",
+        "musaafir",
+        "qasr",
+        "taraweeh",
+        "chair",
+        "jamaah"
+      ],
+      "sections": [
+        {
+          "num": 1,
+          "heading": "Importance, Times & Forbidden Times of Salaah",
+          "cite": "Tas-heelul Fiqh L4 pp. 34–39; L6 pp. 34–47",
+          "points": [
+            "Hadith of the five-times-daily river washing away all dirt (Bukhaaree & Muslim, Fiqh L6 p. 34).",
+            "5 Daily Times (Hanafi Asr begins at Mithlain — two shadow lengths). Rakaat totals: Fajr 4 (2 SM + 2 F), Zuhr 12 (4 SM + 4 F + 2 SM + 2 N), Asr 8 (4 SGM + 4 F), Maghrib 7 (3 F + 2 SM + 2 N), Ishaa 17 (4 SGM + 4 F + 2 SM + 2 N + 3 Witr Waajib + 2 N).",
+            "3 Forbidden Times: Sunrise (~15 min), Zawaal/zenith (~5 min), and Sunset (except that day's Asr Fardh). (Fiqh L4 p. 36; L6 p. 45)"
+          ]
+        },
+        {
+          "num": 2,
+          "heading": "The 7 Sharaa'it (Conditions Before Salaah)",
+          "cite": "Tas-heelul Fiqh L3 pp. 40–43; L4 p. 5; L6 pp. 68–72",
+          "points": [
+            "1. Purity of body (Tahaarah). 2. Purity of clothes. 3. Purity of place of Salaah. 4. Covering the Awrah (men: navel to below knee; women: entire body except face, hands & feet).",
+            "5. Correct Salaah time. 6. Facing the Qiblah (North-North-East from South Africa, Fiqh L6 p. 71). 7. Niyyah (heart intention)."
+          ]
+        },
+        {
+          "num": 3,
+          "heading": "The 6 Faraaidh (Pillars Inside Salaah)",
+          "cite": "Tas-heelul Fiqh L4 p. 40; L5 p. 58; L6 pp. 76–79",
+          "points": [
+            "1. Takbeer-e-Tahreema (opening Allaahu Akbar). 2. Qiyaam (standing, if able). 3. Qiraa'at (reciting Qur'aan — min 1 long or 3 short ayahs).",
+            "4. Rukoo (bowing). 5. Two Sajdahs (prostrations) in every rakaah. 6. Qa'dah Akheerah (final sitting for duration of Tashahhud). Omitting any Fardh invalidates Salaah; Sajdatus Sahw cannot repair a missed Fardh."
+          ]
+        },
+        {
+          "num": 4,
+          "heading": "The 14 Waajibaat (Necessary Acts) & Sajdatus Sahw",
+          "cite": "Tas-heelul Fiqh L5 pp. 58–61; L6 pp. 84–89",
+          "points": [
+            "Surah Faatihah; joining an additional Surah (first 2 Fardh & all Sunnah/Nafl/Witr rakaats; Muqtadee stays silent behind Imaam); Qowmah (standing upright after Rukoo); Jalsah (sitting between Sajdahs); Qa'dah Oolaa (first sitting in 3/4-rakaah prayer); Tashahhud in every sitting; Salaam to end Salaah; Witr extra Takbeer & Dua-e-Qunoot; Imaam's loud/soft Qiraa'at; Ta'deel-e-Arkaan (composure); 6 extra Eed Takbeers; proper sequence.",
+            "Sajdatus Sahw (Prostration of Forgetfulness): Triggered by forgetfully omitting/delaying a Waajib or delaying/repeating a Fardh. Method: After Tashahhud in final sitting, make Salaam to the right ONLY → perform 2 Sajdahs → recite Tashahhud, Durood & Dua → end with both Salaams. (Fiqh L6 pp. 88–89)"
+          ]
+        },
+        {
+          "num": 5,
+          "heading": "Sunnah, Mustahab, Gaze Points & Makroohaat",
+          "cite": "Tas-heelul Fiqh L5 pp. 62–70; L6 pp. 92–104",
+          "points": [
+            "Gaze Points (Mustahab): Qiyaam → spot of Sajdah; Rukoo → toes/feet; Sajdah → tip of nose; Seated → lap/thighs; Salaam → shoulders. (Fiqh L5 p. 66; L6 p. 99)",
+            "Key Hanafi Male Postures: Hands raised to earlobes, right hand over left below navel, fingers spread on knees in Rukoo, knees → hands → nose → forehead in Sajdah, elbows raised off ground, left foot flat and right toes facing Qiblah in sitting.",
+            "Makroohaat (19 acts): Fidgeting, cracking knuckles, looking around, resting forearms flat (males), praying bareheaded out of laziness, yawning without covering mouth, pictures of animate objects directly in front/on clothes. (Fiqh L6 pp. 102–104)"
+          ]
+        },
+        {
+          "num": 6,
+          "heading": "Mufsidaat (Nullifiers of Salaah)",
+          "cite": "Tas-heelul Fiqh L5 pp. 71–73; L6 pp. 108–110",
+          "points": [
+            "Speaking even a single word (intentionally or forgetfully); greeting or replying to Salaam/Athaan/sneeze; eating or drinking; Amalul Katheer (excessive movement that looks to an observer as if not in Salaah); laughing aloud; breaking Wudhu; turning chest away from Qiblah; reading directly from a Mushaf during Salaah; sunrise occurring during Fajr."
+          ]
+        },
+        {
+          "num": 7,
+          "heading": "Special Salaahs: Witr, Jumu'ah, Taraweeh, Musaafir, Chair & Jamaa'ah",
+          "cite": "Tas-heelul Fiqh L6 pp. 116–191; L8 pp. 5–24; L11 (Jamaa'ah/Chair); L12 (Hadith Proofs)",
+          "points": [
+            "Witr: 3 rakaats Waajib after Ishaa with Dua-e-Qunoot in 3rd rakaah. (Fiqh L6 pp. 116–117)",
+            "Taraweeh: 20 rakaats Sunnah Mu'akkadah in Ramadhaan. (Fiqh L6 p. 162)",
+            "Salaatul Musaafir (Traveller): Crossing city boundary with intention to travel ≥78 km (48 miles) for <15 days → Qasr (shortening 4-rakaah Fardh to 2) is Waajib. (Fiqh L6 pp. 172–173)",
+            "Nafl Salaahs: Tahajjud, Ishraaq (15–20m after sunrise), Duhaa, Awwaabeen (6 after Maghrib), Salaat-ul-Haajat, Istikhaarah, Salaatul Tasbeeh (300× 3rd Kalimah). (Fiqh L8 pp. 5–12; L9 pp. 3–19)",
+            "Jamaa'ah, Masbooq & Chair Salaah: Full rules on joining late (Masbooq), 44 Masjid Aadaab, and praying on a chair only when unable to stand/prostrate on the floor. (Fiqh L6 p. 136; L11)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ghusl-tayammum",
+      "title": "Ghusl, Tayammum & Tahaarah",
+      "subject": "Fiqh",
+      "grades": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "summary": "Purity of body, clothes, and water, plus complete Hanafi rulings on Ghusl (ritual bath) and Tayammum (dry ablution) across Tas-heelul Fiqh Levels 1, 3–7.",
+      "keywords": [
+        "ghusl",
+        "tayammum",
+        "tahaarah",
+        "najaasah",
+        "istinjaa",
+        "water",
+        "bath",
+        "impurity",
+        "dry ablution"
+      ],
+      "sections": [
+        {
+          "num": 1,
+          "heading": "Istinjaa & Removal of Najaasah (Impurity)",
+          "cite": "Tas-heelul Fiqh L1 pp. 6–16; L5 pp. 4–17; L6 pp. 4–23; L7 pp. 28–33",
+          "points": [
+            "Najaasah Haqeeqi (physical: Ghaleezah heavy vs. Khafeefah light) vs. Hukmee (ritual: Hadath Asghar / Akbar).",
+            "Toilet etiquette: Enter left foot + Dua, sit to urinate (never stand — grave punishment hadith, Fiqh L7 p. 30), never face or turn back to Qiblah, clean with left hand and water, leave right foot + Dua.",
+            "Water categories: Flowing water vs. Stagnant water — Maa'un Katheer (≥20.9 m² / 225 sq ft) vs. Maa'un Qaleel (<20.9 m²). (Fiqh L6 pp. 16–23)"
+          ]
+        },
+        {
+          "num": 2,
+          "heading": "Ghusl — 3 Faraaidh & 8-Step Sunnah Method",
+          "cite": "Tas-heelul Fiqh L3 pp. 28–35; L4 pp. 14–23; L5 pp. 38–47; L7 pp. 52–54",
+          "points": [
+            "3 Faraaidh of Ghusl: (1) Gargle the entire mouth thoroughly, (2) Put water into the nostrils up to the soft bone, (3) Pour water over the entire body from head to toe without leaving a single hair dry.",
+            "Special care areas (Fiqh L7 pp. 52–54): Roots of hair, inside navel, under beard/eyebrows, armpits, earring holes, behind knees, under feet, removing food between teeth/nail polish.",
+            "8-Step Sunnah Method: Niyyah → wash hands to wrists → wash private parts/impurities → perform full Wudhu → pour water 3× over head → 3× right shoulder → 3× left shoulder → rub entire body. (No separate Wudhu needed after Ghusl.)",
+            "4 Sunnah Ghusl occasions: Jumu'ah, both Eeds, before Ihraam, and on the Day of Arafaah. (Fiqh L4 p. 22)"
+          ]
+        },
+        {
+          "num": 3,
+          "heading": "Tayammum (Dry Ablution) — Rules & Distance Note",
+          "cite": "Tas-heelul Fiqh L4 pp. 24–33; L5 pp. 48–53",
+          "points": [
+            "3 Faraaidh of Tayammum: (1) Niyyah, (2) Strike both palms on pure earth/dust and wipe the entire face, (3) Strike again and wipe both forearms including elbows (remove watches/rings, Khilaal of fingers).",
+            "Distance Threshold (Cross-Grade Citation): Tas-heelul Fiqh Level 5 (p. 48) cites 1 Shar'ee mile (1.81 km), whereas Level 4 (p. 28) cites a 2.5 km radius — both are preserved here verbatim.",
+            "Permitted surfaces: Clean soil, stone, clay, lime, unbaked brick, or any surface with thick dust. Not permitted without dust: glass, metal, plastic, wood, cloth, or food. Broken by anything that breaks Wudhu/Ghusl or by finding water."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fasting-zakaah-hajj",
+      "title": "Fasting (Sawm), Zakaah & Hajj",
+      "subject": "Fiqh",
+      "grades": [
+        7,
+        8
+      ],
+      "summary": "Complete pillars of Sawm, I'tikaaf, Sadaqatul Fitr, Qurbani, Zakaat (with South African Rand context), Umrah, and 5-Day Hajjut Tamattu from Tas-heelul Fiqh Levels 7 & 8.",
+      "keywords": [
+        "fasting",
+        "sawm",
+        "ramadhaan",
+        "ramadan",
+        "zakaah",
+        "zakaat",
+        "nisaab",
+        "hajj",
+        "umrah",
+        "qurbani",
+        "itikaaf",
+        "laylatul qadr",
+        "fidya",
+        "kaffarah"
+      ],
+      "sections": [
+        {
+          "num": 1,
+          "heading": "Sawm (Fasting), I'tikaaf & Laylatul Qadr",
+          "cite": "Tas-heelul Fiqh L7 pp. 90–155",
+          "points": [
+            "3 Faraaidh of Fasting: Abstaining from eating, drinking, and marital relations from Subh Saadiq (true dawn) to sunset.",
+            "18 Acts that do NOT break a fast: Eating/drinking forgetfully, applying oil/surma/itr, miswaak, swimming/bathing (if no water enters), non-nutritive injections, wet dream, swallowing one's own saliva.",
+            "Qadhaa vs. Kaffarah: Intentional breaking without valid excuse requires Qadhaa + Kaffarah (60 consecutive days of fasting, or feeding 60 poor 2 meals). Fidya for terminally ill/elderly unable to fast: 1.66 kg wheat or 3.266 kg barley per missed fast.",
+            "I'tikaaf in the last 10 days of Ramadhaan (Sunnah Mu'akkadah alal Kifaayah) & seeking Laylatul Qadr on odd nights with: اَللّٰهُمَّ اِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّيْ."
+          ]
+        },
+        {
+          "num": 2,
+          "heading": "Zakaat, Nisaab & South African Recipients",
+          "cite": "Tas-heelul Fiqh L7 pp. 210–212; Book 8 pp. 77–125",
+          "points": [
+            "Rate: 2.5% (1/40th) annually on net Zakatable wealth held above Nisaab for 1 lunar year (cash, gold, silver, trade stock, receivables minus immediate liabilities).",
+            "Nisaab: 87.48g of gold OR 612.36g of silver (in Hanafi Fiqh, when holding mixed assets/cash, the silver Nisaab is used as it is more beneficial to the poor).",
+            "8 Qur'anic Recipients (Surah Tawbah 9:60): Book 8 (pp. 122–123) explicitly notes 3 categories (Aamileen, Mu'allafatul Quloob, Ar-Riqaab) do not apply in the South African context; Zakaat must be given in ownership (Tamleek) to eligible poor/needy Muslims — NOT to parents, children, spouse, wealthy persons, Banu Haashim, or Masjid construction."
+          ]
+        },
+        {
+          "num": 3,
+          "heading": "Umrah, Hajj & Ziyaarat of Madeenah",
+          "cite": "Tas-heelul Fiqh L7 pp. 200–205; Book 8 pp. 126–195",
+          "points": [
+            "Umrah (Sunnah Mu'akkadah once): 2 Faraaidh (Ihraam, Tawaaf) & 2 Waajibaat (Sa'ee between Safa & Marwah, Halq/Qasr).",
+            "Hajj: 3 Faraaidh (Ihraam, Wuqoof at Arafaat, Tawaaf-e-Ziyaarat) & 6 Waajibaat (Wuqoof at Muzdalifah, Sa'ee, Rami of Jamaraat, Damm-e-Shukr for Tamattu/Qiraan, Halq/Qasr, Tawaaf-e-Widaa).",
+            "3 Types: Ifraad (Hajj only), Qiraan (Umrah + Hajj in one Ihraam), Tamattu (Umrah, exit Ihraam, then re-enter Ihraam on 8th Dhul Hijjah — full 5-day guide in Book 8 pp. 160–169).",
+            "Ziyaarat of Masjid-un-Nabawi ﷺ & Salaam at the Rawdhah Mubarak (Book 8 pp. 188–193)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trade-family-halal",
+      "title": "Halal & Haram, Trade, Family & Janaa'iz",
+      "subject": "Fiqh",
+      "grades": [
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "summary": "Practical adult life rulings from Tas-heelul Fiqh Books 7, 8, 9, 10 & 12: Halal food & slaughter, Islamic business & Riba, Nikaah & family rights, Janaa'iz burial, and South African Islamic Wills.",
+      "keywords": [
+        "halal",
+        "haram",
+        "zabah",
+        "trade",
+        "business",
+        "riba",
+        "takaful",
+        "nikaah",
+        "marriage",
+        "talaaq",
+        "janaazah",
+        "burial",
+        "wills",
+        "inheritance",
+        "faraaidh"
+      ],
+      "sections": [
+        {
+          "num": 1,
+          "heading": "Zabah (Slaughter), Halal/Haram & Marine Animals",
+          "cite": "Tas-heelul Fiqh L7 pp. 176–195",
+          "points": [
+            "Zabah requires reciting Bismillaahi Allaahu Akbar, a sharp knife, and severing at least 3 of the 4 neck passages (windpipe, oesophagus, 2 jugular veins).",
+            "Marine Animals (Hanafi Fiqh): Only fish are Halal from sea creatures; non-fish marine animals (prawns/shellfish etc.) are Makrooh Tahreemi/not Halal in standard Hanafi Fiqh (Book 7 pp. 192–195 — schools of thought differ on this point).",
+            "All intoxicants (alcohol, narcotics) are strictly Haraam."
+          ]
+        },
+        {
+          "num": 2,
+          "heading": "Islamic Business Ethics, Bay', Riba & Finance",
+          "cite": "Tas-heelul Fiqh Book 10 (194 pp.)",
+          "points": [
+            "Valid sale (Bay') requires clear offer & acceptance (Ijaab & Qabool), lawful owned commodity, known price, and absence of Gharar (excessive ambiguity) or Riba (interest).",
+            "Book 10 covers Murabahah, Ijaarah (leasing), partnerships (Shirkah/Mudhaarabah), Takaful vs. conventional insurance, and ethical trade practices for working adults."
+          ]
+        },
+        {
+          "num": 3,
+          "heading": "Nikaah, Family Rights, Talaaq & Hanafi/Shafi'ee Notes",
+          "cite": "Tas-heelul Fiqh Book 9 pp. 28–224",
+          "points": [
+            "Nikaah requires Ijaab & Qabool in one sitting with 2 adult Muslim witnesses (2 men, or 1 man & 2 women), Mehr (minimum 10 dirhams = 30.618g silver; Mehr Faatimi = 500 dirhams = 1,530.9g silver), and Sunnah Walimah.",
+            "Includes South African Jamiatul Ulama Nikaah & Talaaq certificate specimens, mutual rights of spouses, 5 Sunnahs at childbirth (Athaan, Tahneek, Aqeeqah, Tasmiyah, Khitaan), Iddat, and child custody.",
+            "Book 9 Lesson 25 (pp. 175–224) explicitly flags differences between Hanafi and Shafi'ee rulings in footnotes rather than mixing them."
+          ]
+        },
+        {
+          "num": 4,
+          "heading": "Janaa'iz (Funeral & Burial) & SA Islamic Wills",
+          "cite": "Tas-heelul Fiqh Book 8 pp. 26–76; Book 12 (SA Wills Act 7 of 1953)",
+          "points": [
+            "Ghusl of the deceased (Fardh-e-Kifaayah, 15 steps), Kafn (3 pieces male / 5 pieces female), Janaazah Salaah (4 Takbeers, standing — Makrooh Tahreemi inside inner Masjid), Burial in Lahd/Shiq with 3 handfuls of soil.",
+            "Ilmul Faraa'idh (Islamic Inheritance): Book 12 explains fixed Qur'anic shares and how to draft a Shari'ah-compliant Islamic Will valid under the South African Wills Act 7 of 1953."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqaaid-core",
+      "title": "Aqaaid (Islamic Creed & Beliefs)",
+      "subject": "Aqaaid",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "summary": "Complete Sunni Hanafi creed consolidated across all 12 levels of Tas-heelul Aqaa-id: Tawheed, Articles of Imaan, Prophethood, Angels, Soul & Jinn, Qiyaamah, Ahlus Sunnah, Bid'at, and Taqleed.",
+      "keywords": [
+        "aqaaid",
+        "aqeedah",
+        "tawheed",
+        "imaan",
+        "angels",
+        "prophets",
+        "qadr",
+        "taqdeer",
+        "qiyaamah",
+        "dajjal",
+        "soul",
+        "rooh",
+        "jinn",
+        "bidat",
+        "kufr",
+        "taqleed",
+        "ahlus sunnah"
+      ],
+      "sections": [
+        {
+          "num": 1,
+          "heading": "Tawheed & Attributes of Allaah",
+          "cite": "Tas-heelul Aqaa-id L1 pp. 6–41; L5 pp. 4–7; L6 pp. 4–9; L7 pp. 6–16; Book 9 pp. 14–16",
+          "points": [
+            "Allaah is Waajibul Wujood (Necessarily Existent), Al-Qadeem (Eternal without beginning or end), One without partner, child, or likeness.",
+            "Core Attributes (Sifaat): Always manifest (Knowledge, Power, Will, Hearing, Seeing, Life, Speech) and manifest from time to time (giving life/death, honour/disgrace, sustenance — Book 9 p. 15).",
+            "Shirk (associating partners with Allaah, including horoscopes/fortune-tellers/vows to saints) is the sole unforgivable sin if one dies upon it (Q 4:48, Aqaa-id L7 pp. 14–16)."
+          ]
+        },
+        {
+          "num": 2,
+          "heading": "The 7 Articles of Imaan (Imaan-e-Mufassal)",
+          "cite": "Tas-heelul Aqaa-id L4 pp. 12–15; Book 9 pp. 2–13",
+          "points": [
+            "Belief in: (1) Allaah, (2) His Angels (created from Noor, sinless intermediaries & recorders), (3) His Revealed Books (Tawraat, Zaboor, Injeel, and the Final Qur'aan), (4) His Messengers (all Ma'soom/sinless; ~124,000 Ambiyaa; Ulul-Azm: Muhammad ﷺ, Nooh, Ibraaheem, Moosa, Eesaa AS), (5) The Last Day, (6) Taqdeer (all good and bad decreed by Allaah), (7) Resurrection after death.",
+            "Imaan & Deeds (Book 9 pp. 10–13): Salvation requires Imaan; good deeds without Imaan are rewarded only in Dunya, whereas a sinful believer remains in the fold of Imaan and under Allah's mercy (Q 4:48)."
+          ]
+        },
+        {
+          "num": 3,
+          "heading": "The Unseen: The Soul (Rooh), Jinn, Arsh & Kursi",
+          "cite": "Tas-heelul Aqaa-id Book 8 pp. 30–32; Book 9 pp. 17–25",
+          "points": [
+            "The Soul (Q 17:85): Created directly by Allaah's command; pure souls rest in Illi-yeen, evil souls in Sijjeen. Islam rejects reincarnation — this world is Darul Amal (deeds) and the next is Darul Jazaa (recompense). (Book 9 pp. 17–19)",
+            "Jinn & Shayateen: Created from smokeless fire to worship Allaah; Jinn include both pious and evil, whereas Shayateen are wholly evil; Shaytaan cannot assume the form of Rasoolullah ﷺ in a dream. (Book 9 pp. 21–24)",
+            "Heavens (Book 8 pp. 30–31): The Arsh (borne by 8 angels), The Kursi, Sidratul Muntaha (limit of angels, surpassed only by Nabee ﷺ on Mi'raaj), and Baitul Ma'moor (Qiblah of angels directly above the Ka'bah)."
+          ]
+        },
+        {
+          "num": 4,
+          "heading": "Ahlus Sunnah wal Jama'ah, Dhururiyaat-e-Deen, Bid'at & Taqleed",
+          "cite": "Tas-heelul Aqaa-id L7 pp. 32–71; Book 8 pp. 1–29, 37–43; Book 9 pp. 26–39; Books 11–12",
+          "points": [
+            "Ahlus Sunnah wal Jama'ah: Those whose beliefs and practices follow the Qur'aan and Sunnah as understood and practised by Rasoolullah ﷺ and his Noble Sahaabah RA. (Book 8 pp. 20–21)",
+            "Dhururiyaat-e-Deen (Essentials of Deen): Neglecting a Fardh/Waajib/Sunnah is sinful, whereas denying or mocking its established status in Deen (e.g., denying Miswaak is Sunnah) leads to Kufr. (Book 8 p. 23)",
+            "Bid'at (Innovation): 5 main causes — ignorance of Deen, love for fame, imitating non-Islamic customs, blind following of forefathers, and discarding the Sunnah. (Book 8 pp. 25–28)",
+            "Sha'aa'ir of Islam (Book 9 pp. 26–28): Preserving Islamic symbols (Athaan, Masjid, Salaah, Beard, Eid) and refraining from religious symbols of other faiths.",
+            "Taqleed-e-Shakhsi: Following one of the four authentic Sunni schools of Fiqh (Hanafi, Shafi'ee, Maaliki, Hanbali) for laypersons. (Aqaa-id L7 pp. 70–71; Books 11–12)"
+          ]
+        },
+        {
+          "num": 5,
+          "heading": "Signs of Qiyaamah & The Hereafter",
+          "cite": "Tas-heelul Aqaa-id L3 pp. 10–25; L5 pp. 20–31; L6 pp. 66–102; L7 pp. 76–83",
+          "points": [
+            "Major Signs: Appearance of Imaam Mahdee, emergence of Dajjaal (protection: first/last 10 ayahs of Surah Kahf), physical descent of Nabee Eesaa AS, Yajooj & Majooj, Sun rising from the West, Daabbatul Ardh, Cold Breeze, and the Blowing of the Soor (Trumpet).",
+            "Hereafter: 50,000-year Day, Shade of the Arsh, Mizaan (Scales), Hawdh-e-Kawthar, Bridge of Siraat, 8 doors of Jannah (greatest bliss: seeing Allaah Ta'ala) and 7 doors of Jahannam."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hadith-foundations",
+      "title": "Hadith — Authority & Selected Prophetic Guidance",
+      "subject": "Hadith",
+      "grades": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "summary": "Authority of Hadeeth as a primary source of Shari'ah (Tas-heelul Aqaa-id Book 8 Lesson 4) alongside verified Ahaadeeth cited across the uploaded Tas-heel and Essential Duas curriculum.",
+      "keywords": [
+        "hadith",
+        "hadeeth",
+        "sunnah",
+        "shariah",
+        "sahabah",
+        "bukhari",
+        "muslim",
+        "tirmizi"
+      ],
+      "gapNote": "No standalone Tas-heelul Hadeeth textbook was uploaded yet; every narration below is verified directly from Aqaa-id Book 8 Lesson 4, Tas-heelul Fiqh, Akhlaaq, and Essential Duas.",
+      "sections": [
+        {
+          "num": 1,
+          "heading": "Hadeeth as a Primary Source of Shari'ah",
+          "cite": "Tas-heelul Aqaa-id Book 8 Lesson 4 (pp. 13–19)",
+          "points": [
+            "Definition: Hadeeth refers to the words, actions, and silent approvals of Rasoolullah ﷺ (the Sunnah).",
+            "Qur'anic Proofs: \"Obey Allah and obey the Rasul\" (Q 4:59); \"Whoever obeys the Rasul has obeyed Allah\" (Q 4:80); \"He does not speak of his own desire, but it is an inspiration revealed unto him\" (Q 53:3–4).",
+            "Practical Necessity: The Qur'aan commands Salaah, Zakaah, and Hajj, while the exact rakaats, times, Nisaab, and rites are explained through Hadeeth (Q 16:44)."
+          ]
+        },
+        {
+          "num": 2,
+          "heading": "Selected Verified Ahaadeeth & Daily Application",
+          "cite": "Fiqh L1, L3, L6; Akhlaaq L1–L6; Essential Duas Gr 1–7",
+          "points": [
+            "Knowledge: \"Whenever Allah desires good for a person, He grants him deep understanding (Fiqh) of the Deen.\" (Fiqh L1 & L3 Intro)",
+            "Character: \"I have been sent to perfect good character.\" & \"Fear of Allaah and good manners will admit us into Jannah.\" (Akhlaaq L1 p. 5)",
+            "Purity & Salaah: \"The key to Jannah is Salaah, and the key to Salaah is purity.\" (Ahmad — Fiqh L3 p. 24)",
+            "Protecting the Tongue: \"Whoever keeps silent will be safe.\" (Ahmad — Akhlaaq L4 p. 24) and guarding against Gheebat (backbiting — Muslim, Akhlaaq L6 p. 20).",
+            "Mercy & Visiting the Sick: 70,000 angels make dua of mercy for one who visits a sick person morning or evening. (Essential Duas Gr 5 p. 64)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seerah-history",
+      "title": "Seerah of Rasoolullah ﷺ & Islamic History",
+      "subject": "Seerah",
+      "grades": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "summary": "Complete prophetic biography and Islamic history from Tas-heelut Taa-reekh Levels 2–12 and Jamiatul Ulama KZN Grade 5 Seerah — from Makki & Madani Seerah through the Four Khulafaa to Islam in South Africa.",
+      "keywords": [
+        "seerah",
+        "history",
+        "taareekh",
+        "makkah",
+        "madinah",
+        "hijrah",
+        "badr",
+        "uhud",
+        "khulafaa",
+        "abu bakr",
+        "umar",
+        "uthman",
+        "ali",
+        "south africa",
+        "cape"
+      ],
+      "sections": [
+        {
+          "num": 1,
+          "heading": "Makki Period (571–622 CE): Birth, Prophethood, Taif & Mi'raaj",
+          "cite": "Tas-heelut Taa-reekh L3 & L5; KZN Seerah Gr 5 pp. 4–40",
+          "points": [
+            "Birth: Monday 12th Rabi-ul-Awwal (570/571 CE), raised with Sayyiditina Haleemah Sa'diyah RA; known before Prophethood as As-Saadiq & Al-Ameen; Hajr-e-Aswad arbitration.",
+            "Marriage to Sayyiditina Khadeejah RA (age 25 & 40); First Revelation at age 40 in Cave of Hira (Surah Al-Alaq vv. 1–5).",
+            "Persecution, Habsha migrations, 3-year boycott in Shi'b Abi Taalib, Year of Sorrow, Journey to Taaif (mercy shown despite being stoned), and Israa & Mi'raaj (gift of 5 daily Salaah)."
+          ]
+        },
+        {
+          "num": 2,
+          "heading": "Madani Period (1–11 AH): Hijrah, Badr to Conquest of Makkah & Farewell Hajj",
+          "cite": "Tas-heelut Taa-reekh L4 & L6 (97-Event Chronology); KZN Seerah Gr 5 pp. 42–72",
+          "points": [
+            "Hijrah via Cave of Thawr → Masjid Quba (14 days) → Masjid-un-Nabawi, Mu-aakhaat (brotherhood), Charter of Madeenah, and institution of Athaan (Bilal RA).",
+            "Key Milestones: Badr (17 Ramadhaan 2 AH, 313 vs 1,000), Uhud (3 AH), Trench/Ahzaab (5 AH), Treaty of Hudaybiyah (6 AH), Khaibar (7 AH), Peaceful Conquest of Makkah (8 AH, General Amnesty), Tabook (9 AH), Farewell Hajj Sermon (10 AH, 124,000 Sahabah), Demise on 12 Rabi-ul-Awwal 11 AH."
+          ]
+        },
+        {
+          "num": 3,
+          "heading": "Khulafaa-e-Raashideen & Classical Islamic History",
+          "cite": "Tas-heelut Taa-reekh L7, Book 8, Book 9, Book 10, Books 11–12",
+          "points": [
+            "Sayyidina Abu Bakr RA (L7 pp. 9–108): Ridda wars, First Compilation of the Qur'aan by Zaid bin Thaabit RA.",
+            "Sayyidina Umar RA (L7 pp. 125–214): Damascus, Jerusalem (Pact of Ilia), Qadisiyyah, Islamic Calendar, public welfare & judiciary.",
+            "Sayyidina Uthmaan RA (Book 8 pp. 1–121): Standardisation of the Mushaf (Jami'ul-Quraan), first Islamic navy, 2nd Jumu'ah Athaan.",
+            "Sayyidina Ali RA (Book 8 pp. 122–232): Ahlus Sunnah respect for all Sahabah, justice (Qadi Shuraih), martyrdom 40 AH; followed by Umayyads (Books 9–10), Abbasids, Salahuddin, Ottomans & Moguls (Books 11–12)."
+          ]
+        },
+        {
+          "num": 4,
+          "heading": "Islam in South Africa",
+          "cite": "Tas-heelut Taa-reekh Books 11–12 Lesson 15 (pp. 158–173)",
+          "points": [
+            "Arrival of Islam at the Cape (1652–1694) with Shaykh Yusuf of Macassar and Tuan Guru (establishing the first Masjid and Madressah in Bo-Kaap), followed by the growth of Muslim communities across Natal, Transvaal (Johannesburg/Fordsburg), and the establishment of South African Ulama bodies and the Maktab/Madressah system."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "akhlaaq-daily",
+      "title": "Islamic Character (Akhlaaq) & Daily Life",
+      "subject": "Akhlaaq",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "summary": "Complete Islamic character & etiquette curriculum across all 6 levels of Tas-heelul Akhlaaq wal Aadaab: family & parents, neighbours, speech, honesty, dressing, digital self-respect, and brotherhood.",
+      "keywords": [
+        "akhlaaq",
+        "aadaab",
+        "character",
+        "parents",
+        "neighbours",
+        "speech",
+        "tongue",
+        "backbiting",
+        "gheebat",
+        "honesty",
+        "dressing",
+        "salaam",
+        "eating",
+        "sleep"
+      ],
+      "sections": [
+        {
+          "num": 1,
+          "heading": "Rights of Parents, Elders, Relatives & Neighbours",
+          "cite": "Tas-heelul Akhlaaq L1–L6 (L4 pp. 20–23; L5 pp. 16–18; L6 pp. 6–12)",
+          "points": [
+            "Parents: Never say 'Oof', serve them in old age, make daily dua (Q 17:24), and send Esaale Thawaab if deceased.",
+            "Neighbours (3 types: Muslim relative = 3 rights, Muslim = 2 rights, non-Muslim = 1 right — Akhlaaq L5 p. 16; L6 pp. 10–11).",
+            "Silatur-Rahim (maintaining family ties even with those who cut them) and respecting elders & teachers."
+          ]
+        },
+        {
+          "num": 2,
+          "heading": "Guarding the Tongue, Honesty & Digital Self-Respect",
+          "cite": "Tas-heelul Akhlaaq L3 pp. 20–21; L4 pp. 14–15, 24–29; L6 pp. 16–22",
+          "points": [
+            "Truthfulness & Keeping Promises: Lying even in jest is condemned; breaking promises is a sign of hypocrisy.",
+            "Backbiting (Gheebat) vs. Slander (Buhtaan) & Hasad (Jealousy): Guarding against mocking nicknames (e.g. shortening Islamic names, L4 p. 28).",
+            "Self-Respect (Akhlaaq L6 pp. 16–17): Guarding dignity in public, speech, and online/social media spaces."
+          ]
+        },
+        {
+          "num": 3,
+          "heading": "Daily Sunnah Habits: Eating, Drinking, Sleeping, Dressing & Salaam",
+          "cite": "Tas-heelul Akhlaaq L1, L2, L4, L5, L6; Essential Duas Gr 1 & 3",
+          "points": [
+            "Eating & Drinking: Wash hands, Bismillaah aloud, right hand, sit, eat from front of plate, don't criticise food, drink in 3 sips sitting, Alhamdulillaah after.",
+            "Sleeping: Wudhu, miswaak, dust bed 3×, sleep on right side facing Qiblah, recite Aayatul Kursi & Tasbeeh Faatimah, daily Muhaasabah (self-accountability).",
+            "Dressing & Modesty: Clean, loose, non-transparent clothing covering Awrah, no silk/gold for men, avoiding wasteful designer obsession (Akhlaaq L4 pp. 34–37; L6 pp. 24–25)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quran-tafseer",
+      "title": "Qur'an Reading, Tajweed & Tafseer of Short Surahs",
+      "subject": "Quran",
+      "grades": [
+        1,
+        2,
+        8,
+        9
+      ],
+      "summary": "Structured Indo-Pak Qur'an reading progression (Towards Reading The Qur'an Parts 1–2 & 13-Line Mushaf) plus Tafseer and daily lessons of 23 core Salaah Surahs from Tas-heel Duroosil Quraan Books 8 & 9.",
+      "keywords": [
+        "quran",
+        "quraan",
+        "tajweed",
+        "tafseer",
+        "surah",
+        "faatiha",
+        "ikhlaas",
+        "asr",
+        "indopak",
+        "mushaf",
+        "makhaarij",
+        "reading"
+      ],
+      "sections": [
+        {
+          "num": 1,
+          "heading": "Foundational Reading & Indo-Pak Script Progression",
+          "cite": "Towards Reading The Qur'an Parts 1–2 (LMA); 13-Line Indo-Pak Mushaf",
+          "points": [
+            "Follows the South African 13-Line Indo-Pak Mushaf script conventions: standing fathah/kasrah, inverted dhammah, curved jazm/sukoon, and Indo-Pak waqf signs (ط, ج, ز, ص, قف, صل, لا, م, ع).",
+            "8-stage progression: Alphabet recognition → Articulation (Makhaarij) → Joining letters & Harakaat → Tanween, Madd & Tashdeed → Reading words → Short Surahs → Complete Ayahs → Fluency & basic Tajweed."
+          ]
+        },
+        {
+          "num": 2,
+          "heading": "Science of Tafseer & 23 Core Salaah Surahs",
+          "cite": "Tas-heel Duroosil Quraan Book 8 (pp. 1–66) & Book 9 (pp. 1–76)",
+          "points": [
+            "6 Authentic Sources of Tafseer (from Ma'ariful Quraan Vol. 1, Book 9 pp. 1–16): Qur'aan by Qur'aan, Hadeeth, Sahabah, Taabi'een, Arabic language, and sound Shari'ah insight — warning against personal Tafseer bir-Ra'i.",
+            "Book 8 (13 Surahs): Al-Faatihah (3 degrees of Hidaayat, Rahmaan vs. Raheem), An-Naas, Al-Falaq, Al-Ikhlaas (1/3 of Qur'aan), Al-Lahab, An-Nasr, Al-Kaafiroon, Al-Kawthar, Al-Maa'oon, Al-Quraish, Al-Feel, Al-Humazah, Al-Asr.",
+            "Book 9 (10 Surahs): At-Takaathur (3 degrees of Yaqeen), Al-Qaari'ah, Al-Aadiyaat, Az-Zilzaal, Al-Bayyinah, Al-Qadr, Al-Alaq, At-Teen, Al-Inshiraah, Adh-Dhuhaa."
+          ]
+        }
+      ]
+    }
+  ],
+  "grades": [
+    {
+      "grade": 1,
+      "level": "Foundation Year",
+      "summary": "Cleanliness, foundational Tawheed, daily manners, Prophet stories & early Seerah, Arabic alphabet & first 23 Essential Duas.",
+      "books": [
+        {
+          "subject": "Fiqh",
+          "book": "Tas-heelul Fiqh Level 1",
+          "lessons": [
+            "Istinjaa & Toilet Etiquette (pp. 6–16)",
+            "Keeping the Body Clean (pp. 17–23)",
+            "Clean Habits: Miswaak, Nails & Hands (pp. 24–32)",
+            "Clean Surroundings & Environment (pp. 33–40)"
+          ]
+        },
+        {
+          "subject": "Aqaaid",
+          "book": "Tas-heelul Aqaa-id Level 1",
+          "lessons": [
+            "Tawheed & Story of Bilal RA (pp. 6–11)",
+            "Al-Aleem, Al-Baseer, As-Samee' (pp. 12–29)",
+            "Al-Wadood & Ar-Raheem (pp. 30–41)",
+            "Nabee Muhammad ﷺ Final Messenger (pp. 42–47)"
+          ]
+        },
+        {
+          "subject": "Akhlaaq",
+          "book": "Tas-heelul Akhlaaq Level 1",
+          "lessons": [
+            "My Classroom & My Home (pp. 6–9)",
+            "A Good Muslim — Story of Abdullaah (pp. 10–11)",
+            "Give & Take, Eating & Drinking Habits (pp. 14–21)"
+          ]
+        },
+        {
+          "subject": "Seerah",
+          "book": "Tas-heelut Taa-reekh Level 1",
+          "lessons": [
+            "Lesson 1–2: Aadam (AS) & Aadam (AS) on Earth (pp. 6–13)",
+            "Lesson 3–4: Nooh (AS) & Building of the Ark (pp. 14–21)",
+            "Lesson 5–6: Ibraaheem (AS) & The Sacrifice of Ibraaheem (AS) (pp. 22–29)",
+            "Lesson 7–8: Yoosuf (AS) & Yoosuf (AS) in Egypt (pp. 30–37)",
+            "Lesson 9–11: Nabee Muhammad ﷺ — Birth, Childhood & Character (pp. 38–49)"
+          ]
+        },
+        {
+          "subject": "Quran",
+          "book": "Towards Reading The Qur'an Part 1",
+          "lessons": [
+            "Arabic Alphabet Recognition (Indo-Pak)",
+            "Joining Letters & Short Vowels (Fathah, Kasrah, Dhammah)",
+            "Jazm, Tashdeed & Basic Words"
+          ]
+        },
+        {
+          "subject": "Duas",
+          "book": "Essential Duas for Muslims (Gr 1)",
+          "lessons": [
+            "5 Kalimahs, Imaan-e-Mujmal & Mufassal (#1–7, pp. 1–8)",
+            "Salaam, Eating, Sleeping & Toilet Duas (#8–17, pp. 9–15)",
+            "Sneezing, Knowledge, Parents & Durood (#18–23, pp. 16–19)"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "level": "Primary Level 2",
+      "summary": "Wudhu & Salaah recitations, core beliefs, early Seerah, and Sunnah habits.",
+      "books": [
+        {
+          "subject": "Fiqh",
+          "book": "Tas-heelul Fiqh Level 2",
+          "lessons": [
+            "Introduction to Tahaarah & Wudhu",
+            "Qiblah, Athaan & Basic Salaah Postures",
+            "Practising Short Salaah Recitations"
+          ]
+        },
+        {
+          "subject": "Aqaaid",
+          "book": "Tas-heelul Aqaa-id Level 2",
+          "lessons": [
+            "Belief in Allaah, Angels & Revealed Books",
+            "Belief in Prophets & The Last Day",
+            "Respecting the Qur'aan & Masjid"
+          ]
+        },
+        {
+          "subject": "Akhlaaq",
+          "book": "Tas-heelul Akhlaaq Level 2",
+          "lessons": [
+            "When I Go to Learn & Avoiding Greed (pp. 6–11)",
+            "Care for Pets, Relatives, Poor & Orphans (pp. 12–23)",
+            "8 Sunnahs of Sleep, Visiting & Play (pp. 24–34)"
+          ]
+        },
+        {
+          "subject": "Seerah",
+          "book": "Tas-heelut Taa-reekh Level 2",
+          "lessons": [
+            "Early Life of Rasoolullah ﷺ",
+            "Stories of the Ambiyaa & Sahaabah"
+          ]
+        },
+        {
+          "subject": "Quran",
+          "book": "Towards Reading The Qur'an Part 2",
+          "lessons": [
+            "Madd, Tanween, Noon Saakinah & Meem Saakinah Intro",
+            "Reading Full Ayahs & Short Surahs in Indo-Pak Script"
+          ]
+        },
+        {
+          "subject": "Duas",
+          "book": "Essential Duas for Muslims (Gr 2)",
+          "lessons": [
+            "Complete Hanafi Salaah Recitations (#24–36, pp. 21–28)",
+            "Azaan, Iqaamah, Fajr Addition & Dua after Azaan (#37–39, pp. 29–33)"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "level": "Primary Level 3",
+      "summary": "Faraaidh & Sunnahs of Wudhu/Ghusl, 7 Conditions of Salaah, Makki Seerah & daily Wudhu/Masjid duas.",
+      "books": [
+        {
+          "subject": "Fiqh",
+          "book": "Tas-heelul Fiqh Level 3",
+          "lessons": [
+            "5 Arabic Fiqh Terms (pp. 4–7)",
+            "4 Faraaidh & 13 Sunnahs of Wudhu + 13 Steps (pp. 8–19)",
+            "8 Breakers & 4 Occasions Wudhu is Necessary (pp. 20–27)",
+            "Ghusl 3 Faraaidh & 8 Steps, Qiblah, 7 Conditions of Salaah & Athaan (pp. 28–48)"
+          ]
+        },
+        {
+          "subject": "Aqaaid",
+          "book": "Tas-heelul Aqaa-id Level 3",
+          "lessons": [
+            "Allaah is the Greatest & The Last Day (pp. 6–13)",
+            "Jannah, Jahannam & Taqdeer (pp. 14–21)",
+            "Life After Death & 5 Pillars of Islaam (pp. 22–28)"
+          ]
+        },
+        {
+          "subject": "Akhlaaq",
+          "book": "Tas-heelul Akhlaaq Level 3",
+          "lessons": [
+            "Seeking Knowledge, Helping Needy & Care for Animals (pp. 6–13)",
+            "Kindness, Respect & Truthfulness (pp. 14–21)",
+            "10 Etiquettes of Salaam & The Masjid (pp. 22–27)"
+          ]
+        },
+        {
+          "subject": "Seerah",
+          "book": "Tas-heelut Taa-reekh Level 3",
+          "lessons": [
+            "Makki Seerah — 16 Lessons: Birth to Hijrah (pp. 6–39)"
+          ]
+        },
+        {
+          "subject": "Duas",
+          "book": "Essential Duas for Muslims (Gr 3)",
+          "lessons": [
+            "Wudhu & Masjid Duas + 7 Masjid Aadaab (#40–44, pp. 35–37)",
+            "Water, Milk, Clothes, Mirror, Home & Rain (#45–52, pp. 38–43)",
+            "Good News, Loss, Bodily Pain, Difficulty & Death on Imaan (#53–57, pp. 44–46)"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "level": "Primary Level 4",
+      "summary": "Tayammum, Salaah Times & 6 Faraaidh, Madani Seerah, 10 Major Sins & Travel/Witr/Fasting Duas.",
+      "books": [
+        {
+          "subject": "Fiqh",
+          "book": "Tas-heelul Fiqh Level 4",
+          "lessons": [
+            "Mustahab & Makrooh Wudhu; Ghusl 10 Sunan & 5 Makroohaat (pp. 8–23)",
+            "Tayammum 3 Faraaidh & Permitted Surfaces (pp. 24–33)",
+            "Salaah Times, 3 Forbidden Times & Rakaat Chart (pp. 34–39)",
+            "6 Faraaidh & Practical 2-Rakaah Hanafi Salaah (pp. 40–44)"
+          ]
+        },
+        {
+          "subject": "Aqaaid",
+          "book": "Tas-heelul Aqaa-id Level 4",
+          "lessons": [
+            "Purpose of Creation, 3 Principles & 7 Articles of Imaan (pp. 4–15)",
+            "5 Pillars, Ihsaan & 10 Major Sins (pp. 16–23)",
+            "Ambiyaa, Al-Haseeb & 3 Conditions of Tawbah (pp. 24–35)"
+          ]
+        },
+        {
+          "subject": "Akhlaaq",
+          "book": "Tas-heelul Akhlaaq Level 4",
+          "lessons": [
+            "Conduct, Forgiveness, Promises & Wastefulness (pp. 6–19)",
+            "Parents, Guarding the Tongue & Nicknames (pp. 20–29)",
+            "Friends, Dressing/Awrah & Theft (pp. 30–40)"
+          ]
+        },
+        {
+          "subject": "Seerah",
+          "book": "Tas-heelut Taa-reekh Level 4",
+          "lessons": [
+            "Madani Seerah — 18 Lessons: Quba, Badr, Uhud, Ahzaab, Hudaybiyah, Conquest of Makkah, Farewell Hajj & Demise (pp. 6–61)"
+          ]
+        },
+        {
+          "subject": "Duas",
+          "book": "Essential Duas for Muslims (Gr 4)",
+          "lessons": [
+            "Travel & Entering City Duas (#58–61, pp. 48–50)",
+            "Dua-e-Qunoot, After Witr, New Moon & Fasting (#62–66, pp. 51–55)",
+            "Eating Elsewhere, First Fruit & Calamity (#67–70, pp. 56–59)"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "level": "Intermediate Level 5",
+      "summary": "Comprehensive Wudhu/Ghusl/Tayammum/Salaah Fiqh, Dual Seerah (Tas-heel + KZN), and Janaazah/Distress Duas.",
+      "books": [
+        {
+          "subject": "Fiqh",
+          "book": "Tas-heelul Fiqh Level 5",
+          "lessons": [
+            "Najaasah, Water Rules, Istinjaa & Miswaak (pp. 4–21)",
+            "Complete Wudhu: Faraaidh, Sunnah, Mustahab, Makrooh, Breakers & Non-breakers (pp. 22–37)",
+            "Ghusl, Tayammum (1.81 km), Masah on Khuffain & Bandages (pp. 38–57)",
+            "Salaah: 6 Faraaidh, 13 Waajibaat, Sunan, 16 Makroohaat, 16 Mufsidaat & Practical Guide (pp. 58–81)"
+          ]
+        },
+        {
+          "subject": "Aqaaid",
+          "book": "Tas-heelul Aqaa-id Level 5",
+          "lessons": [
+            "Qualities of Allaah, Angels & Compilation of Qur'aan (pp. 4–15)",
+            "Nabee Muhammad ﷺ, Minor & Major Signs of Qiyaamah (pp. 16–23)",
+            "Hereafter, Jannah & Jahannam, Al-Maani & Al-Hadee (pp. 24–36)"
+          ]
+        },
+        {
+          "subject": "Akhlaaq",
+          "book": "Tas-heelul Akhlaaq Level 5",
+          "lessons": [
+            "Walking, Talking, Joking & 10 Rights of Neighbours (pp. 6–18)",
+            "Self-Respect, Hosts, Sharing & 11 Table Manners (pp. 20–33)",
+            "10 Etiquettes of Jumu'ah & 10 Duties of Muslims (pp. 34–37)"
+          ]
+        },
+        {
+          "subject": "Seerah",
+          "book": "Tas-heelut Taa-reekh L5 + KZN Seerah Gr 5",
+          "lessons": [
+            "Detailed Makki Seerah — 21 Lessons (Tas-heel L5 pp. 6–89)",
+            "Moulana Baandwi's Seerah: Birth to Hijrah & Early Madinah (KZN Gr 5 pp. 4–72)"
+          ]
+        },
+        {
+          "subject": "Duas",
+          "book": "Essential Duas for Muslims (Gr 5)",
+          "lessons": [
+            "Financial Difficulty, Distress, Fever & Visiting Sick (#71–74, pp. 61–64)",
+            "Time of Death, Janaazah Salaah & Graveyard Duas (#75–82, pp. 65–72)"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "level": "Intermediate Level 6",
+      "summary": "Mastery of Salaah (Sajdatus Sahw, Witr, Jumu'ah, Musaafir, Eed), End-Times Aqaaid, Madani Seerah & 99 Names.",
+      "books": [
+        {
+          "subject": "Fiqh",
+          "book": "Tas-heelul Fiqh Level 6",
+          "lessons": [
+            "Najaasah & Well Purification (20.9 m², pp. 4–23)",
+            "Salaah Times, 14 Waajibaat, Sajdatus Sahw, 19 Makroohaat & 23 Mufsidaat (pp. 34–110)",
+            "Witr, Jamaa'ah, Masbooq, Qadhaa, Jumu'ah, Taraweeh & Sajdah Tilaawah (pp. 116–168)",
+            "Musaafir (78 km / <15 days), Eed, Janaazah & Practical Salaah (pp. 172–206)"
+          ]
+        },
+        {
+          "subject": "Aqaaid",
+          "book": "Tas-heelul Aqaa-id Level 6",
+          "lessons": [
+            "Sifaat of Allaah, Miracle of Qur'aan, Wahee & Ilhaam vs. Waswaas (pp. 4–35)",
+            "Mujizaat, Karaamaat, Istidraaj & Auliyaa (pp. 40–59)",
+            "Imaam Mahdee, Dajjaal, Descent of Eesaa AS & Yajooj/Majooj (pp. 66–102)"
+          ]
+        },
+        {
+          "subject": "Akhlaaq",
+          "book": "Tas-heelul Akhlaaq Level 6",
+          "lessons": [
+            "Parents, Elders, Neighbours, Relatives & Kindness (pp. 6–15)",
+            "Self-Respect (incl. online), Honesty, Backbiting vs. Slander & Hasad (pp. 16–22)",
+            "Dressing, Salaam/Musaafaha & Eating Habits (pp. 24–29)"
+          ]
+        },
+        {
+          "subject": "Seerah",
+          "book": "Tas-heelut Taa-reekh Level 6",
+          "lessons": [
+            "97-Event Chronology & 18 In-Depth Madani Seerah Lessons (pp. 6–188)"
+          ]
+        },
+        {
+          "subject": "Duas",
+          "book": "Essential Duas for Muslims (Gr 6)",
+          "lessons": [
+            "Sunset, Moon, Drought, Excessive Rain & New Clothes (#83–87, pp. 74–76)",
+            "Leaving Gathering, Shopping Centre & 99 Names of Allaah (#88–90, pp. 77–81)"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 7,
+      "level": "Senior Primary Level 7",
+      "summary": "Adult Wudhu Masaail, Complete Fasting, Qurbani, Halal/Haram, Umrah, Zakaat Nisaab, Abu Bakr & Umar RA, Sayyidul Istighfaar.",
+      "books": [
+        {
+          "subject": "Fiqh",
+          "book": "Tas-heelul Fiqh Level 7",
+          "lessons": [
+            "Masah on Khuffain/Bandages, Ma'zoor & 36 Adult Wudhu Masaail (pp. 6–54)",
+            "Complete Sawm/Fasting, I'tikaaf, Laylatul Qadr & Sadaqatul Fitr (pp. 90–155)",
+            "Qurbani, Aqeeqah, Zabah, Halal/Haram & Marine Animals (pp. 158–195)",
+            "Umrah 24-Step Guide & Zakaat Nisaab (pp. 200–212)"
+          ]
+        },
+        {
+          "subject": "Aqaaid",
+          "book": "Tas-heelul Aqaa-id Level 7",
+          "lessons": [
+            "Allaah The Majestic, Forms of Shirk & Ulul-Azm Ambiyaa (pp. 6–27)",
+            "Bid'ah, Good Deeds, Tawbah, Asharah Mubasharah & Taqleed (pp. 32–71)",
+            "Final Signs of Qiyaamah & Soor (pp. 76–83)"
+          ]
+        },
+        {
+          "subject": "Seerah",
+          "book": "Tas-heelut Taa-reekh Level 7",
+          "lessons": [
+            "Khilafat of Sayyidina Aboo Bakr As-Siddeeq RA (16 Lessons, pp. 9–108)",
+            "Khilafat of Sayyidina Umar Al-Faarooq RA (13 Lessons, pp. 125–214)"
+          ]
+        },
+        {
+          "subject": "Duas",
+          "book": "Essential Duas for Muslims (Gr 7)",
+          "lessons": [
+            "Qurbaani & Slaughtering Duas (#91–92, pp. 83–85)",
+            "Sayyidul Istighfaar, Istikhaarah (+ Alternative), Comprehensive Dua & 10 Etiquettes (#93–95, pp. 86–92)"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 8,
+      "level": "Secondary Book 8",
+      "summary": "Nafl Salaah, Complete Janaa'iz, Zakaat & Hajj, Hadeeth as Shari'ah, Tafseer of 13 Surahs, Uthmaan & Ali RA.",
+      "books": [
+        {
+          "subject": "Fiqh",
+          "book": "Tas-heelul Fiqh Book 8",
+          "lessons": [
+            "Nafl Salaahs, Sutra, Masbooq & Qadha (pp. 5–24)",
+            "Complete Janaa'iz & Burial Fiqh (pp. 26–76)",
+            "Complete Zakaat Fiqh & SA Worked Examples (pp. 77–125)",
+            "Complete Hajj, 5-Day Tamattu & Madinah Ziyaarat (pp. 126–195)"
+          ]
+        },
+        {
+          "subject": "Aqaaid",
+          "book": "Tas-heelul Aqaa-id Book 8",
+          "lessons": [
+            "Ta'weel-e-Baatil, 7 Kufr Categories & 12 Nullifiers (pp. 1–12)",
+            "Hadeeth as Source of Shari'ah & Ahlus Sunnah (pp. 13–22)",
+            "Dhururiyaat-e-Deen, 5 Causes of Bid'at, Arsh/Kursi, Creation & Qadianism (pp. 23–43)"
+          ]
+        },
+        {
+          "subject": "Quran",
+          "book": "Tas-heel Duroosil Quraan Book 8",
+          "lessons": [
+            "Introduction to Science of Tafseer (pp. 1–5)",
+            "Tafseer & Lessons of 13 Core Salaah Surahs: Al-Faatihah to Al-Asr (pp. 6–66)"
+          ]
+        },
+        {
+          "subject": "Seerah",
+          "book": "Tas-heelut Taa-reekh Book 8",
+          "lessons": [
+            "Sayyidina Uthmaan Zun-Nurain RA (21 Lessons, pp. 1–121)",
+            "Sayyidina Ali Al-Murtadhaa RA (21 Lessons, pp. 122–232)"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 9,
+      "level": "Secondary Book 9",
+      "summary": "Complete Nikaah & Family Fiqh, Soul & Jinn, Sha'aa'ir of Islam, Tafseer of 10 Surahs, Hasan & Muawiya RA.",
+      "books": [
+        {
+          "subject": "Fiqh",
+          "book": "Tas-heelul Fiqh Book 9",
+          "lessons": [
+            "Istisqaa, Khauf, Salaatul Tasbeeh & Istikhaarah (pp. 3–19)",
+            "Complete Nikaah, Mehr, Wali, Rights & Childbirth Sunnahs (pp. 28–126)",
+            "Talaaq, Iddat, Custody & Haiz/Nifaas with Hanafi/Shafi'ee Footnotes (pp. 127–224)"
+          ]
+        },
+        {
+          "subject": "Aqaaid",
+          "book": "Tas-heelul Aqaa-id Book 9",
+          "lessons": [
+            "Reality of Aqaaid, Articles of Imaan & Imaan vs. Deeds (pp. 2–13)",
+            "Sole Controller, The Soul (Rooh), Jinn & Shayateen (pp. 14–25)",
+            "Sha'aa'ir of Islam, The Khalifah & Rulings on Kufr (pp. 26–39)"
+          ]
+        },
+        {
+          "subject": "Quran",
+          "book": "Tas-heel Duroosil Quraan Book 9",
+          "lessons": [
+            "Science of Tafseer from Ma'ariful Quraan (pp. 1–16)",
+            "Tafseer of 10 Surahs: Takaathur to Adh-Dhuhaa (pp. 17–76)"
+          ]
+        },
+        {
+          "subject": "Seerah",
+          "book": "Tas-heelut Taa-reekh Book 9",
+          "lessons": [
+            "Sayyidina Hasan RA & Sayyidina Amir Muawiya RA (pp. 4–67)",
+            "Events of Karbala (61 AH) & Early Umayyad Era (pp. 68–124)"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 10,
+      "level": "Senior Book 10",
+      "summary": "Islamic Business, Trade & Finance, Status of the Sahaabah RA, and Umayyad History.",
+      "books": [
+        {
+          "subject": "Fiqh",
+          "book": "Tas-heelul Fiqh Book 10",
+          "lessons": [
+            "Islamic Law of Trade & Sales (Bay')",
+            "Prohibition of Riba (Interest) & Gharar",
+            "Ijaarah (Leasing), Takaful & Islamic Finance"
+          ]
+        },
+        {
+          "subject": "Aqaaid",
+          "book": "Tas-heelul Aqaa-id Book 10",
+          "lessons": [
+            "Honour & Rank of the Noble Sahaabah RA",
+            "Virtues of the Four Rightly-Guided Khulafaa"
+          ]
+        },
+        {
+          "subject": "Seerah",
+          "book": "Tas-heelut Taa-reekh Book 10",
+          "lessons": [
+            "Abdullah bin Zubair RA & Umar bin Abdul Aziz RA",
+            "Umayyad Administration & Expansion"
+          ]
+        },
+        {
+          "subject": "Duas",
+          "book": "Tas-heelud Du'aa (Grades 1–10)",
+          "lessons": [
+            "Comprehensive Advanced Masnoon Duas & Adhkaar"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 11,
+      "level": "Senior Book 11",
+      "summary": "Jamaa'ah, 44 Masjid Aadaab, Chair Salaah, Advanced Aqaaid, and Abbasid to Ottoman History.",
+      "books": [
+        {
+          "subject": "Fiqh",
+          "book": "Tas-heelul Fiqh Book 11",
+          "lessons": [
+            "Rules of Jamaa'ah & Imaamat",
+            "44 Aadaab of the Masjid",
+            "Detailed Rules of Chair Salaah for the Ill/Elderly"
+          ]
+        },
+        {
+          "subject": "Aqaaid",
+          "book": "Tas-heelul Aqaa-id Books 11–12",
+          "lessons": [
+            "Advanced Tawheed, Taqdeer & Nubuwwat",
+            "Taqleed-e-Shakhsi, Barzakh & Qiyaamah"
+          ]
+        },
+        {
+          "subject": "Seerah",
+          "book": "Tas-heelut Taa-reekh Books 11–12",
+          "lessons": [
+            "Abbasids, Salahuddin Ayyubi, Ottomans, Moguls & Palestine"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 12,
+      "level": "Matric / Final Book 12",
+      "summary": "Islamic Inheritance (Ilmul Faraa'idh), SA Wills Act 7 of 1953, Hanafi Salaah Hadith Proofs & Islam in South Africa.",
+      "books": [
+        {
+          "subject": "Fiqh",
+          "book": "Tas-heelul Fiqh Book 12",
+          "lessons": [
+            "Ilmul Faraa'idh (Islamic Law of Inheritance)",
+            "South African Wills Act 7 of 1953 & Shari'ah Compliance",
+            "Contemporary Fiqh Issues & Hanafi Salaah Hadith Proofs"
+          ]
+        },
+        {
+          "subject": "Aqaaid",
+          "book": "Tas-heelul Aqaa-id Books 11–12",
+          "lessons": [
+            "Defending Sunni Creed & Navigating Contemporary Ideologies"
+          ]
+        },
+        {
+          "subject": "Seerah",
+          "book": "Tas-heelut Taa-reekh Books 11–12",
+          "lessons": [
+            "Lesson 15: History of Islam in South Africa (pp. 158–173)"
+          ]
+        }
+      ]
+    }
+  ],
+  "salaah": [
+    {
+      "step": 1,
+      "name": "Preparation & Niyyah",
+      "status": "Fardh (Shart)",
+      "posture": "Stand upright facing Qiblah (NNE from South Africa), feet ~4 fingers apart, gaze at spot of Sajdah.",
+      "arabic": "نَوَيْتُ أَنْ أُصَلِّيَ لِلّٰهِ تَعَالَى",
+      "translit": "Heart intention (verbalising is not required)",
+      "translation": "I intend to perform this specific Salaah sincerely for Allaah Ta'ala.",
+      "when": "Immediately before Takbeer-e-Tahreema.",
+      "cite": "Tas-heelul Fiqh L3 p. 40; L6 pp. 68–72"
+    },
+    {
+      "step": 2,
+      "name": "Takbeer-e-Tahreema",
+      "status": "Fardh (Rukn)",
+      "posture": "Males raise both hands so thumbs touch earlobes (palms facing Qiblah), then fold right hand over left below the navel.",
+      "arabic": "اَللّٰهُ أَكْبَرُ",
+      "translit": "Allaahu Akbar",
+      "translation": "Allaah Ta'ala is the Greatest.",
+      "when": "To formally enter Salaah.",
+      "cite": "Essential Duas Gr 2 #24 p. 21; Fiqh L6 p. 76"
+    },
+    {
+      "step": 3,
+      "name": "Qiyaam (Standing)",
+      "status": "Fardh (Rukn)",
+      "posture": "Stand calmly and upright with right hand clasping left wrist below the navel (males), eyes fixed on the Sajdah spot.",
+      "arabic": "قِيَام",
+      "translit": "Qiyaam (Standing posture)",
+      "translation": "Standing in humility before Allaah.",
+      "when": "Throughout recitation in every rakaah.",
+      "cite": "Tas-heelul Fiqh L4 p. 40; L6 p. 76"
+    },
+    {
+      "step": 4,
+      "name": "Thanaa (Sanaa)",
+      "status": "Sunnah",
+      "posture": "Remain standing silently with hands folded.",
+      "arabic": "سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَىٰ جَدُّكَ وَلَا إِلٰهَ غَيْرُكَ",
+      "translit": "Subhaanakallaahumma wa bi-hamdika wa tabaarakasmuka wa ta'aalaa jadduka wa laa ilaaha ghayruk",
+      "translation": "Glory be to You, O Allaah, and praise be to You; blessed is Your Name, lofty is Your greatness, and there is no Deity besides You.",
+      "when": "Softly in the 1st rakaah right after Takbeer-e-Tahreema.",
+      "cite": "Essential Duas Gr 2 #25 p. 21 (Tirmizi)"
+    },
+    {
+      "step": 5,
+      "name": "Ta'awwuz & Tasmiyah",
+      "status": "Sunnah",
+      "posture": "Remain standing silently in Qiyaam.",
+      "arabic": "أَعُوْذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيْمِ ۝ بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+      "translit": "A'oodhu billaahi minash-shaytaanir-rajeem. Bismillaahir-Rahmaanir-Raheem.",
+      "translation": "I seek protection in Allaah from Shaytaan, the rejected. In the name of Allaah, the Most Kind, the Most Merciful.",
+      "when": "Ta'awwuz in 1st rakaah only; Tasmiyah softly before Surah Faatihah in every rakaah (except behind Imaam).",
+      "cite": "Essential Duas Gr 2 #26–27 p. 22"
+    },
+    {
+      "step": 6,
+      "name": "Surah Al-Faatihah",
+      "status": "Waajib",
+      "posture": "Stand attentively; say 'Aameen' softly at the end (Hanafi Fiqh).",
+      "arabic": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ ۝ الرَّحْمٰنِ الرَّحِيْمِ ۝ مَالِكِ يَوْمِ الدِّيْنِ ۝ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِيْنُ ۝ اِهْدِنَا الصِّرَاطَ الْمُسْتَقِيْمَ ۝ صِرَاطَ الَّذِيْنَ أَنْعَمْتَ عَلَيْهِمْ ۙ غَيْرِ الْمَغْضُوْبِ عَلَيْهِمْ وَلَا الضَّالِّيْنَ ۝",
+      "translit": "Al-hamdu lillaahi Rabbil-'aalameen. Ar-Rahmaanir-Raheem. Maaliki yawmid-deen. Iyyaaka na'budu wa iyyaaka nasta'een. Ihdinas-siraatal-mustaqeem. Siraatal-ladheena an'amta 'alayhim, ghayril-maghdoobi 'alayhim wa lad-daalleen. (Aameen)",
+      "translation": "All praise is for Allaah, Lord of the worlds. The Most Compassionate, Most Merciful. Master of the Day of Judgement. You alone we worship and You alone we ask for help. Guide us to the Straight Path — the path of those You have favoured, not those who earned anger nor those who went astray.",
+      "when": "In every rakaah (Muqtadee stays silent behind Imaam in Hanafi Fiqh).",
+      "cite": "Tas-heelul Fiqh L6 p. 84; Duroosil Quraan Bk 8 pp. 6–14"
+    },
+    {
+      "step": 7,
+      "name": "Additional Surah (e.g. Surah Al-Ikhlaas)",
+      "status": "Waajib",
+      "posture": "Remain standing in Qiyaam.",
+      "arabic": "قُلْ هُوَ اللّٰهُ أَحَدٌ ۝ اَللّٰهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُوْلَدْ ۝ وَلَمْ يَكُنْ لَّهُ كُفُوًا أَحَدٌ ۝",
+      "translit": "Qul Huwallaahu Ahad. Allaahus-Samad. Lam yalid wa lam yoolad. Wa lam yakul-lahoo kufuwan ahad.",
+      "translation": "Say: He is Allaah, the One. Allaah, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent.",
+      "when": "First 2 rakaats of Fardh, and every rakaah of Sunnah, Nafl & Witr (min 3 short ayahs or 1 long ayah).",
+      "cite": "Tas-heelul Fiqh L6 p. 84; Duroosil Quraan Bk 8 pp. 21–23"
+    },
+    {
+      "step": 8,
+      "name": "Ruku (Bowing)",
+      "status": "Fardh (Rukn)",
+      "posture": "Say Allaahu Akbar, bow with back flat and level, grasp knees with fingers spread (males), gaze at feet.",
+      "arabic": "سُبْحَانَ رَبِّيَ الْعَظِيْمِ",
+      "translit": "Subhaana Rabbiyal-'Azeem (3×)",
+      "translation": "Glory be to my Rabb, the Great.",
+      "when": "Recite at least 3 times (odd number) while still in Ruku.",
+      "cite": "Essential Duas Gr 2 #28 p. 22; Fiqh L6 p. 77"
+    },
+    {
+      "step": 9,
+      "name": "Qaumah (Rising from Ruku)",
+      "status": "Waajib",
+      "posture": "Rise fully upright with arms at sides, pausing briefly in composure (Ta'deel).",
+      "arabic": "سَمِعَ اللّٰهُ لِمَنْ حَمِدَهُ ۝ رَبَّنَا وَلَكَ الْحَمْدُ",
+      "translit": "Sami'allaahu liman hamidah (Imaam/individual) — Rabbanaa wa lakal-hamd (Muqtadee/individual)",
+      "translation": "Allaah hears the one who praises Him. Our Sustainer, to You belongs all praise.",
+      "when": "While rising and standing upright after Ruku.",
+      "cite": "Essential Duas Gr 2 #29–31 pp. 23–24; Fiqh L6 p. 84"
+    },
+    {
+      "step": 10,
+      "name": "Sajdah (First Prostration)",
+      "status": "Fardh (Rukn)",
+      "posture": "Say Allaahu Akbar, go down: knees → hands → nose → forehead. Elbows raised off floor (males), toes facing Qiblah, gaze at tip of nose.",
+      "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَىٰ",
+      "translit": "Subhaana Rabbiyal-A'laa (3×)",
+      "translation": "Glory be to my Rabb, the Most High.",
+      "when": "Recite at least 3 times while prostrating.",
+      "cite": "Essential Duas Gr 2 #32 p. 24; Fiqh L4 p. 43"
+    },
+    {
+      "step": 11,
+      "name": "Jalsah (Sitting Between Two Sajdahs)",
+      "status": "Waajib",
+      "posture": "Sit calmly on left foot with right foot upright (toes facing Qiblah), hands on thighs, gaze at lap.",
+      "arabic": "اَللّٰهُمَّ اغْفِرْ لِيْ وَارْحَمْنِيْ وَعَافِنِيْ وَاهْدِنِيْ وَارْزُقْنِيْ",
+      "translit": "Allaahummaghfir lee warhamnee wa 'aafinee wahdinee warzuqnee",
+      "translation": "O Allaah, forgive me, have mercy on me, grant me safety, guide me, and provide me with sustenance.",
+      "when": "Between the 1st and 2nd Sajdah (then perform the 2nd Sajdah).",
+      "cite": "Essential Duas Gr 2 #33 p. 25 (Abu Dawood); Fiqh L6 p. 84"
+    },
+    {
+      "step": 12,
+      "name": "Tashahhud (At-Tahiyyaat — Hanafi)",
+      "status": "Waajib",
+      "posture": "Sit in Qa'dah. Form ring with thumb & middle finger, raise index finger at 'Laa ilaaha' and lower at 'Illallaah'.",
+      "arabic": "اَلتَّحِيَّاتُ لِلّٰهِ وَالصَّلَوٰتُ وَالطَّيِّبَاتُ ۝ اَلسَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ ۝ اَلسَّلَامُ عَلَيْنَا وَعَلَىٰ عِبَادِ اللّٰهِ الصَّالِحِيْنَ ۝ أَشْهَدُ أَنْ لَّا إِلٰهَ إِلَّا اللّٰهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُوْلُهُ",
+      "translit": "At-tahiyyaatu lillaahi was-salawaatu wat-tayyibaat. As-salaamu 'alayka ayyuhan-nabiyyu wa rahmatullaahi wa barakaatuh. As-salaamu 'alaynaa wa 'alaa 'ibaadillaahis-saaliheen. Ash-hadu al-laa ilaaha illallaahu wa ash-hadu anna Muhammadan 'abduhoo wa rasooluh.",
+      "translation": "All devotions through words, bodily actions, and wealth are due to Allaah. Peace be upon you, O Prophet ﷺ, and Allaah's mercy and blessings. Peace be upon us and upon the righteous servants of Allaah. I bear witness there is no Deity besides Allaah, and Muhammad ﷺ is His servant and messenger.",
+      "when": "In Qa'dah Oolaa (after 2nd rakaah) and Qa'dah Akheerah (final sitting).",
+      "cite": "Essential Duas Gr 2 #34 p. 26 (Hanafi); Fiqh L6 p. 84"
+    },
+    {
+      "step": 13,
+      "name": "Durood-e-Ibraaheem",
+      "status": "Sunnah",
+      "posture": "Remain seated in Qa'dah Akheerah.",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَّعَلَىٰ آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَىٰ إِبْرَاهِيْمَ وَعَلَىٰ آلِ إِبْرَاهِيْمَ إِنَّكَ حَمِيْدٌ مَّجِيْدٌ ۝ اَللّٰهُمَّ بَارِكْ عَلَىٰ مُحَمَّدٍ وَّعَلَىٰ آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَىٰ إِبْرَاهِيْمَ وَعَلَىٰ آلِ إِبْرَاهِيْمَ إِنَّكَ حَمِيْدٌ مَّجِيْدٌ",
+      "translit": "Allaahumma salli 'alaa Muhammadin wa 'alaa aali Muhammadin kamaa sallayta 'alaa Ibraaheema wa 'alaa aali Ibraaheema innaka Hameedum-Majeed. Allaahumma baarik 'alaa Muhammadin wa 'alaa aali Muhammadin kamaa baarakta 'alaa Ibraaheema wa 'alaa aali Ibraaheema innaka Hameedum-Majeed.",
+      "translation": "O Allaah, shower Your mercy upon Muhammad ﷺ and his family as You showered mercy upon Ibraaheem AS and his family; surely You are Praiseworthy and Most High. O Allaah, bless Muhammad ﷺ and his family as You blessed Ibraaheem AS and his family; surely You are Praiseworthy and Most High.",
+      "when": "In the final sitting (Qa'dah Akheerah) after Tashahhud.",
+      "cite": "Essential Duas Gr 2 #35 p. 27 (Ibn Maajah)"
+    },
+    {
+      "step": 14,
+      "name": "Dua After Durood-e-Ibraaheem",
+      "status": "Sunnah",
+      "posture": "Remain seated calmly in Qa'dah Akheerah.",
+      "arabic": "اَللّٰهُمَّ إِنِّيْ ظَلَمْتُ نَفْسِيْ ظُلْمًا كَثِيْرًا وَّلَا يَغْفِرُ الذُّنُوْبَ إِلَّا أَنْتَ فَاغْفِرْ لِيْ مَغْفِرَةً مِّنْ عِنْدِكَ وَارْحَمْنِيْ إِنَّكَ أَنْتَ الْغَفُوْرُ الرَّحِيْمُ",
+      "translit": "Allaahumma innee zalamtu nafsee zulman katheeran wa laa yaghfirudh-dhunooba illaa Anta, faghfir lee maghfiratam-min 'indika warhamnee innaka Antal-Ghafoorur-Raheem.",
+      "translation": "O Allaah, I have wronged myself greatly and nobody forgives sins except You. Grant me forgiveness from Yourself and have mercy on me; surely You are The Forgiver, The Merciful.",
+      "when": "Immediately after Durood-e-Ibraaheem before Salaam.",
+      "cite": "Essential Duas Gr 2 #36 p. 28 (Tirmizi)"
+    },
+    {
+      "step": 15,
+      "name": "Salaam (Concluding Salaah)",
+      "status": "Waajib",
+      "posture": "Turn face to the right shoulder saying Salaam, then to the left shoulder saying Salaam.",
+      "arabic": "اَلسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ",
+      "translit": "As-salaamu 'alaykum wa rahmatullaah (right, then left)",
+      "translation": "May the peace and mercy of Allaah be upon you.",
+      "when": "To conclude Salaah (intending peace upon the angels & worshippers).",
+      "cite": "Tas-heelul Fiqh L4 p. 44; L6 p. 85"
+    },
+    {
+      "step": 16,
+      "name": "Post-Salaah Dhikr & Tasbeeh Faatimah",
+      "status": "Mustahabb",
+      "posture": "Remain seated briefly after Fardh Salaah.",
+      "arabic": "أَسْتَغْفِرُ اللّٰهَ (٣) ۝ سُبْحَانَ اللّٰهِ (٣٣) ۝ اَلْحَمْدُ لِلّٰهِ (٣٣) ۝ اَللّٰهُ أَكْبَرُ (٣٤)",
+      "translit": "Astaghfirullaah (3×) · Subhaanallaah (33×) · Alhamdulillaah (33×) · Allaahu Akbar (34×) + Aayatul Kursi",
+      "translation": "I seek Allaah's forgiveness · Glory be to Allaah · All praise is for Allaah · Allaah is the Greatest.",
+      "when": "After completing Fardh Salaah.",
+      "cite": "Tas-heelul Fiqh L5 p. 81; L6 p. 206"
+    }
+  ],
+  "quranSurahs": [
+    {
+      "num": 1,
+      "name": "Surah Al-Faatihah",
+      "arabicName": "سُوْرَةُ الْفَاتِحَةِ",
+      "meaning": "The Opening",
+      "tafseerCite": "Tas-heel Duroosil Quraan Book 8 pp. 6–14",
+      "ayahs": [
+        {
+          "num": 1,
+          "code": "001001",
+          "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝",
+          "translit": "Bismillaahir-Rahmaanir-Raheem",
+          "translation": "In the name of Allaah, the Most Compassionate, the Most Merciful.",
+          "tajweedNote": "Madd Aaridh on Raheem (2–4 counts) when stopping; heavy Raa with fathah."
+        },
+        {
+          "num": 2,
+          "code": "001002",
+          "arabic": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ ۙ۝",
+          "translit": "Al-hamdu lillaahi Rabbil-'aalameen",
+          "translation": "All praise is due to Allaah, Lord of all the worlds.",
+          "tajweedNote": "Clear throat Haa (ح) in Al-hamdu and 'Ayn (ع) in 'aalameen."
+        },
+        {
+          "num": 3,
+          "code": "001003",
+          "arabic": "الرَّحْمٰنِ الرَّحِيْمِ ۙ۝",
+          "translit": "Ar-Rahmaanir-Raheem",
+          "translation": "The Most Compassionate, the Most Merciful.",
+          "tajweedNote": "Standing fathah (khada zabar) on Meem in Rahmaan (2 counts)."
+        },
+        {
+          "num": 4,
+          "code": "001004",
+          "arabic": "مَالِكِ يَوْمِ الدِّيْنِ ؕ۝",
+          "translit": "Maaliki yawmid-deen",
+          "translation": "Master of the Day of Judgement.",
+          "tajweedNote": "Indo-Pak waqf sign (ط / ؕ) indicates a good stopping point."
+        },
+        {
+          "num": 5,
+          "code": "001005",
+          "arabic": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِيْنُ ؕ۝",
+          "translit": "Iyyaaka na'budu wa iyyaaka nasta'een",
+          "translation": "You alone we worship, and You alone we ask for help.",
+          "tajweedNote": "Hold the Tashdeed on Yaa in Iyyaaka clearly."
+        },
+        {
+          "num": 6,
+          "code": "001006",
+          "arabic": "اِهْدِنَا الصِّرَاطَ الْمُسْتَقِيْمَ ۙ۝",
+          "translit": "Ihdinas-siraatal-mustaqeem",
+          "translation": "Guide us along the Straight Path.",
+          "tajweedNote": "Full-mouth Saad (ص), Taa (ط), and Qaaf (ق)."
+        },
+        {
+          "num": 7,
+          "code": "001007",
+          "arabic": "صِرَاطَ الَّذِيْنَ أَنْعَمْتَ عَلَيْهِمْ ۙ غَيْرِ الْمَغْضُوْبِ عَلَيْهِمْ وَلَا الضَّآلِّيْنَ ۝",
+          "translit": "Siraatal-ladheena an'amta 'alayhim, ghayril-maghdoobi 'alayhim wa lad-daalleen",
+          "translation": "The path of those You have favoured, not those who earned anger nor those who went astray.",
+          "tajweedNote": "Madd Laazim (6 counts) on الضَّآلِّيْنَ followed by strong Tashdeed on Laam."
+        }
+      ]
+    },
+    {
+      "num": 112,
+      "name": "Surah Al-Ikhlaas",
+      "arabicName": "سُوْرَةُ الْإِخْلَاصِ",
+      "meaning": "Purity of Faith",
+      "tafseerCite": "Tas-heel Duroosil Quraan Book 8 pp. 21–23",
+      "ayahs": [
+        {
+          "num": 1,
+          "code": "112001",
+          "arabic": "قُلْ هُوَ اللّٰهُ أَحَدٌ ۚ۝",
+          "translit": "Qul Huwallaahu Ahad",
+          "translation": "Say: He is Allaah, the One.",
+          "tajweedNote": "Qalqalah (echoing bounce) on Daal when stopping on Ahad."
+        },
+        {
+          "num": 2,
+          "code": "112002",
+          "arabic": "اَللّٰهُ الصَّمَدُ ۚ۝",
+          "translit": "Allaahus-Samad",
+          "translation": "Allaah, the Eternal Refuge.",
+          "tajweedNote": "Heavy Saad (ص) and Qalqalah on Daal at the stop."
+        },
+        {
+          "num": 3,
+          "code": "112003",
+          "arabic": "لَمْ يَلِدْ وَلَمْ يُوْلَدْ ۙ۝",
+          "translit": "Lam yalid wa lam yoolad",
+          "translation": "He neither begets nor is born.",
+          "tajweedNote": "Qalqalah on both Daal saakinah letters (yalid, yoolad)."
+        },
+        {
+          "num": 4,
+          "code": "112004",
+          "arabic": "وَلَمْ يَكُنْ لَّهُ كُفُوًا أَحَدٌ ۝",
+          "translit": "Wa lam yakul-lahoo kufuwan ahad",
+          "translation": "Nor is there to Him any equivalent.",
+          "tajweedNote": "Idghaam without Ghunnah (ن + ل) in yakul-lahoo; Izhaar on kufuwan ahad."
+        }
+      ]
+    },
+    {
+      "num": 103,
+      "name": "Surah Al-Asr",
+      "arabicName": "سُوْرَةُ الْعَصْرِ",
+      "meaning": "The Declining Day",
+      "tafseerCite": "Tas-heel Duroosil Quraan Book 8 pp. 62–66",
+      "ayahs": [
+        {
+          "num": 1,
+          "code": "103001",
+          "arabic": "وَالْعَصْرِ ۙ۝",
+          "translit": "Wal-'asr",
+          "translation": "By time,",
+          "tajweedNote": "Heavy Saad (ص) and heavy Raa when stopping."
+        },
+        {
+          "num": 2,
+          "code": "103002",
+          "arabic": "إِنَّ الْإِنْسَانَ لَفِيْ خُسْرٍ ۙ۝",
+          "translit": "Innal-insaana lafee khusr",
+          "translation": "Surely mankind is in loss,",
+          "tajweedNote": "Ghunnah (2 counts) on Noon Mushaddadah in Inna; Ikhfaa in insaan."
+        },
+        {
+          "num": 3,
+          "code": "103003",
+          "arabic": "إِلَّا الَّذِيْنَ آمَنُوْا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ ۙ وَتَوَاصَوْا بِالصَّبْرِ ۝",
+          "translit": "Illal-ladheena aamanoo wa 'amilus-saalihaati wa tawaasaw bil-haqqi wa tawaasaw bis-sabr",
+          "translation": "Except those who believe, do righteous deeds, and advise one another to truth and patience.",
+          "tajweedNote": "Qalqalah on Qaaf (if stopping) and Baa in bis-sabr."
+        }
+      ]
+    },
+    {
+      "num": 114,
+      "name": "Surah An-Naas",
+      "arabicName": "سُوْرَةُ النَّاسِ",
+      "meaning": "Mankind",
+      "tafseerCite": "Tas-heel Duroosil Quraan Book 8 pp. 15–17",
+      "ayahs": [
+        {
+          "num": 1,
+          "code": "114001",
+          "arabic": "قُلْ أَعُوْذُ بِرَبِّ النَّاسِ ۙ۝",
+          "translit": "Qul a'oodhu bi-Rabbin-naas",
+          "translation": "Say: I seek refuge in the Lord of mankind,",
+          "tajweedNote": "Ghunnah (2 counts) on Noon Mushaddadah in An-Naas."
+        },
+        {
+          "num": 2,
+          "code": "114002",
+          "arabic": "مَلِكِ النَّاسِ ۙ۝",
+          "translit": "Malikin-naas",
+          "translation": "The Sovereign of mankind,",
+          "tajweedNote": "Ghunnah on Noon Mushaddadah."
+        },
+        {
+          "num": 3,
+          "code": "114003",
+          "arabic": "إِلٰهِ النَّاسِ ۙ۝",
+          "translit": "Ilaahin-naas",
+          "translation": "The God of mankind,",
+          "tajweedNote": "Standing fathah on Laam in Ilaahi."
+        },
+        {
+          "num": 4,
+          "code": "114004",
+          "arabic": "مِنْ شَرِّ الْوَسْوَاسِ ۙ الْخَنَّاسِ ۙ۝",
+          "translit": "Min sharril-waswaasil-khannaas",
+          "translation": "From the evil of the retreating whisperer,",
+          "tajweedNote": "Ikhfaa on Noon Saakinah before Sheen (min sharri)."
+        },
+        {
+          "num": 5,
+          "code": "114005",
+          "arabic": "الَّذِيْ يُوَسْوِسُ فِيْ صُدُوْرِ النَّاسِ ۙ۝",
+          "translit": "Alladhee yuwaswisu fee sudoorin-naas",
+          "translation": "Who whispers into the chests of mankind,",
+          "tajweedNote": "Heavy Saad (ص) in sudoor."
+        },
+        {
+          "num": 6,
+          "code": "114006",
+          "arabic": "مِنَ الْجِنَّةِ وَالنَّاسِ ۝",
+          "translit": "Minal-jinnati wan-naas",
+          "translation": "From among the jinn and mankind.",
+          "tajweedNote": "Ghunnah on both Al-Jinnati and Wan-Naas."
+        }
+      ]
+    }
+  ],
+  "quranStages": [
+    {
+      "stage": 1,
+      "title": "Arabic Letter Recognition (Indo-Pak)",
+      "source": "Towards Reading The Qur'an Pt 1",
+      "goal": "Recognise all 29 letters in isolated Indo-Pak calligraphy without hesitation."
+    },
+    {
+      "stage": 2,
+      "title": "Letter Articulation (Makhaarij)",
+      "source": "Towards Reading The Qur'an Pt 1",
+      "goal": "Distinguish throat letters (ع ح ه خ غ) and full-mouth letters (ص ض ط ظ خ غ ق)."
+    },
+    {
+      "stage": 3,
+      "title": "Joining Letters & Harakaat",
+      "source": "Towards Reading The Qur'an Pt 1",
+      "goal": "Read connected letter forms with Zabar (Fathah), Zer (Kasrah), and Pesh (Dhammah)."
+    },
+    {
+      "stage": 4,
+      "title": "Jazm, Tashdeed, Madd & Tanween",
+      "source": "Towards Reading The Qur'an Pt 2",
+      "goal": "Apply Indo-Pak standing vowels, curved Jazm, doubled letters, and Qalqalah."
+    },
+    {
+      "stage": 5,
+      "title": "Reading Complete Qur'anic Words",
+      "source": "Towards Reading The Qur'an Pt 2",
+      "goal": "Decode multi-syllable words smoothly without spelling out letter by letter."
+    },
+    {
+      "stage": 6,
+      "title": "Reading Short Salaah Surahs",
+      "source": "Duroosil Quraan Bk 8 & 13-Line Mushaf",
+      "goal": "Recite Al-Faatihah and the last 10 Surahs accurately with Sheikh Al-Husary."
+    },
+    {
+      "stage": 7,
+      "title": "Reading Complete Ayahs & Waqf",
+      "source": "13-Line Big Font Indo-Pak Mushaf",
+      "goal": "Observe Indo-Pak stopping signs (ط, ج, م, لا, قف) and breath control."
+    },
+    {
+      "stage": 8,
+      "title": "Fluency & Applied Basic Tajweed",
+      "source": "Duroosil Quraan Bk 8–9 & Teacher Review",
+      "goal": "Build daily Juz fluency and submit recordings to a qualified Qaari/Ustaadh."
+    }
+  ],
+  "duas": [
+    {
+      "id": "d1",
+      "num": 1,
+      "grade": 1,
+      "cat": "Kalimahs & Belief",
+      "title": "1st Kalimah (Tayyibah)",
+      "arabic": "لَا إِلٰهَ إِلَّا اللّٰهُ مُحَمَّدٌ رَّسُوْلُ اللّٰهِ",
+      "translit": "Laa ilaaha illallaahu Muhammadur-Rasoolullaah",
+      "translation": "There is no God besides Allaah Ta'ala. Hadhrat Muhammad ﷺ is the Messenger of Allaah Ta'ala.",
+      "when": "Daily renewal of Imaan (100× daily recommended).",
+      "virtue": "Whoever reads this Kalimah 100 times daily, his face will shine like a full moon on the Day of Qiyaamah. (Tabraani)",
+      "cite": "Essential Duas Gr 1 #1 p. 1"
+    },
+    {
+      "id": "d2",
+      "num": 11,
+      "grade": 1,
+      "cat": "Eating & Drinking",
+      "title": "Before Eating",
+      "arabic": "بِسْمِ اللّٰهِ وَعَلَىٰ بَرَكَةِ اللّٰهِ",
+      "translit": "Bismillaahi wa 'alaa barakatillaah",
+      "translation": "In the name of Allaah Ta'ala and upon the blessings of Allaah Ta'ala.",
+      "when": "Aloud right before starting any meal.",
+      "virtue": "Brings Barakah (blessing) into one's meal. If forgotten, say: Bismillaahi awwalahoo wa aakhirahoo.",
+      "cite": "Essential Duas Gr 1 #11–12 p. 11"
+    },
+    {
+      "id": "d3",
+      "num": 13,
+      "grade": 1,
+      "cat": "Eating & Drinking",
+      "title": "After Eating",
+      "arabic": "اَلْحَمْدُ لِلّٰهِ الَّذِيْ أَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مِنَ الْمُسْلِمِيْنَ",
+      "translit": "Al-hamdu lillaahil-ladhee at'amanaa wa saqaanaa wa ja'alanaa minal-muslimeen",
+      "translation": "All praise be to Allaah Ta'ala who gave us food and drink and made us Muslims.",
+      "when": "Upon finishing a meal.",
+      "virtue": "Allaah Ta'ala becomes pleased when His servant praises Him after meals. (Al-Hisnul Haseen p. 144)",
+      "cite": "Essential Duas Gr 1 #13 p. 12"
+    },
+    {
+      "id": "d4",
+      "num": 14,
+      "grade": 1,
+      "cat": "Sleeping & Waking",
+      "title": "Before Sleeping",
+      "arabic": "اَللّٰهُمَّ بِاسْمِكَ أَمُوْتُ وَأَحْيَىٰ",
+      "translit": "Allaahumma bismika amootu wa ahyaa",
+      "translation": "O Allaah Ta'ala, with Your name do I die and live.",
+      "when": "Upon lying down on the right side to sleep.",
+      "virtue": "Part of the 12 Sunnats of sleeping alongside Wudhu, Aayatul Kursi, and Tasbeeh Faatimah. (Tirmizi)",
+      "cite": "Essential Duas Gr 1 #14 pp. 13–14"
+    },
+    {
+      "id": "d5",
+      "num": 15,
+      "grade": 1,
+      "cat": "Sleeping & Waking",
+      "title": "When Awakening",
+      "arabic": "اَلْحَمْدُ لِلّٰهِ الَّذِيْ أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُوْرُ",
+      "translit": "Al-hamdu lillaahil-ladhee ahyaanaa ba'da maa amaatanaa wa ilayhin-nushoor",
+      "translation": "All praise is due to Allaah Ta'ala who has given us life after death, and to Him is our return.",
+      "when": "Immediately upon waking up.",
+      "virtue": "Starts the day with gratitude and remembrance of the Hereafter. (Bukhaari Vol. 2 p. 934)",
+      "cite": "Essential Duas Gr 1 #15 p. 13"
+    },
+    {
+      "id": "d6",
+      "num": 16,
+      "grade": 1,
+      "cat": "Daily & Home",
+      "title": "Before Entering the Toilet",
+      "arabic": "اَللّٰهُمَّ إِنِّيْ أَعُوْذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+      "translit": "Allaahumma innee a'oodhu bika minal-khubuthi wal-khabaa'ith",
+      "translation": "O Allaah Ta'ala, I seek Your protection from the male and female devils.",
+      "when": "Outside the toilet before stepping in with the left foot.",
+      "virtue": "Shields a Muslim from harmful unseen influences. (Tirmizi Vol. 1 p. 3)",
+      "cite": "Essential Duas Gr 1 #16 p. 14"
+    },
+    {
+      "id": "d7",
+      "num": 17,
+      "grade": 1,
+      "cat": "Daily & Home",
+      "title": "After Leaving the Toilet",
+      "arabic": "غُفْرَانَكَ الْحَمْدُ لِلّٰهِ الَّذِيْ أَذْهَبَ عَنِّي الْأَذَىٰ وَعَافَانِيْ",
+      "translit": "Ghufraanakal-hamdu lillaahil-ladhee adhhaba 'annil-adhaa wa 'aafaanee",
+      "translation": "O Allaah, I seek Your forgiveness. All praise be to Allaah Ta'ala who removed discomfort from me and gave me relief.",
+      "when": "After stepping out with the right foot.",
+      "virtue": "Gratitude for bodily health and relief. (Ibn Maajah p. 26)",
+      "cite": "Essential Duas Gr 1 #17 p. 15"
+    },
+    {
+      "id": "d8",
+      "num": 21,
+      "grade": 1,
+      "cat": "Daily & Home",
+      "title": "For Increase in Knowledge",
+      "arabic": "رَبِّ زِدْنِيْ عِلْمًا",
+      "translit": "Rabbi zidnee 'ilmaa",
+      "translation": "O My Rabb, increase me in knowledge.",
+      "when": "Before studying, reading Qur'aan, or starting a Maktab session.",
+      "virtue": "Qur'anic dua (Surah TaaHaa 20:114); strengthens memory and understanding Insha Allaah.",
+      "cite": "Essential Duas Gr 1 #21 p. 18"
+    },
+    {
+      "id": "d9",
+      "num": 22,
+      "grade": 1,
+      "cat": "Daily & Home",
+      "title": "Dua for Parents",
+      "arabic": "رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِيْ صَغِيْرًا",
+      "translit": "Rabbir-hamhumaa kamaa rabbayaanee sagheeraa",
+      "translation": "O Allaah Ta'ala, have mercy upon them as they had mercy upon me when I was small.",
+      "when": "After every Salaah and daily for living or deceased parents.",
+      "virtue": "Qur'anic command (Surah Bani Israa'eel 17:24); ongoing reward for parents.",
+      "cite": "Essential Duas Gr 1 #22 p. 18"
+    },
+    {
+      "id": "d10",
+      "num": 39,
+      "grade": 2,
+      "cat": "Masjid & Salaah",
+      "title": "Dua After Azaan",
+      "arabic": "اَللّٰهُمَّ رَبَّ هٰذِهِ الدَّعْوَةِ التَّامَّةِ وَالصَّلٰوةِ الْقَائِمَةِ آتِ مُحَمَّدًا الْوَسِيْلَةَ وَالْفَضِيْلَةَ وَابْعَثْهُ مَقَامًا مَّحْمُوْدًا الَّذِيْ وَعَدْتَّهُ إِنَّكَ لَا تُخْلِفُ الْمِيْعَادَ",
+      "translit": "Allaahumma Rabba haadhihid-da'watit-taammati was-salaatil-qaa'imah, aati Muhammadanil-waseelata wal-fadeelah, wab'ath-hu maqaamam-mahmoodanil-ladhee wa'attah, innaka laa tukhliful-mee'aad",
+      "translation": "O Allaah, Rabb of this perfect call and everlasting Salaah, grant Muhammad ﷺ the Waseelah and virtue, and raise him to the praised station You promised him; verily You never break Your promise.",
+      "when": "After hearing the Azaan and reciting Durood Shareef.",
+      "virtue": "Nabee ﷺ said: 'My intercession is necessary on the Day of Qiyaamah for the one who recites Durood and this dua after Azaan.' (Abu Dawood)",
+      "cite": "Essential Duas Gr 2 #39 pp. 32–33"
+    },
+    {
+      "id": "d11",
+      "num": 42,
+      "grade": 3,
+      "cat": "Masjid & Salaah",
+      "title": "After Completing Wudhu",
+      "arabic": "أَشْهَدُ أَنْ لَّا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرِيْكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُوْلُهُ ۝ اَللّٰهُمَّ اجْعَلْنِيْ مِنَ التَّوَّابِيْنَ وَاجْعَلْنِيْ مِنَ الْمُتَطَهِّرِيْنَ",
+      "translit": "Ash-hadu al-laa ilaaha illallaahu wahdahoo laa shareeka lahoo wa ash-hadu anna Muhammadan 'abduhoo wa rasooluh. Allaahummaj-'alnee minat-tawwaabeena waj-'alnee minal-mutatahhireen.",
+      "translation": "I bear witness there is no God besides Allaah alone without partner, and Muhammad ﷺ is His servant and messenger. O Allaah, make me of the repenters and of the purified ones.",
+      "when": "Immediately after completing Wudhu.",
+      "virtue": "All eight doors of Jannah are opened for the one who recites this dua, to enter whichever door he wishes. (Tirmizi Vol. 1 p. 9)",
+      "cite": "Essential Duas Gr 3 #42 p. 36"
+    },
+    {
+      "id": "d12",
+      "num": 43,
+      "grade": 3,
+      "cat": "Masjid & Salaah",
+      "title": "Entering & Leaving the Masjid",
+      "arabic": "اَللّٰهُمَّ افْتَحْ لِيْ أَبْوَابَ رَحْمَتِكَ ۝ اَللّٰهُمَّ إِنِّيْ أَسْأَلُكَ مِنْ فَضْلِكَ",
+      "translit": "Enter (right foot): Allaahummaf-tah lee abwaaba rahmatik · Leave (left foot): Allaahumma innee as'aluka min fadlik",
+      "translation": "O Allaah, open for me the doors of Your mercy. / O Allaah, verily I seek from You Your bounty.",
+      "when": "Stepping into the Masjid with the right foot, and leaving with the left foot (remember to switch off your cell phone!).",
+      "virtue": "Includes 7 Masjid Aadaab from Essential Duas p. 37. (Nasaa'i Vol. 1 p. 119)",
+      "cite": "Essential Duas Gr 3 #43–44 p. 37"
+    },
+    {
+      "id": "d13",
+      "num": 49,
+      "grade": 3,
+      "cat": "Daily & Home",
+      "title": "Entering the Home",
+      "arabic": "اَللّٰهُمَّ إِنِّيْ أَسْأَلُكَ خَيْرَ الْمَوْلِجِ وَخَيْرَ الْمَخْرَجِ بِسْمِ اللّٰهِ وَلَجْنَا وَبِسْمِ اللّٰهِ خَرَجْنَا وَعَلَى اللّٰهِ رَبِّنَا تَوَكَّلْنَا",
+      "translit": "Allaahumma innee as'aluka khayral-mawliji wa khayral-makhraj, bismillaahi walajnaa wa bismillaahi kharajnaa wa 'alallaahi Rabbinaa tawakkalnaa",
+      "translation": "O Allaah, I ask You for the blessings of entering and leaving. In the name of Allaah we enter and leave, and upon Allaah our Sustainer we rely.",
+      "when": "Before entering your home, followed by Salaam to those inside.",
+      "virtue": "Brings peace and Barakah into the home. (Abu Dawood Vol. 2 p. 348)",
+      "cite": "Essential Duas Gr 3 #49 p. 41"
+    },
+    {
+      "id": "d14",
+      "num": 50,
+      "grade": 3,
+      "cat": "Daily & Home",
+      "title": "Leaving the Home",
+      "arabic": "بِسْمِ اللّٰهِ تَوَكَّلْتُ عَلَى اللّٰهِ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ",
+      "translit": "Bismillaahi tawakkaltu 'alallaahi laa hawla wa laa quwwata illaa billaah",
+      "translation": "In the name of Allaah, I rely upon Allaah; there is no power to do good or avoid evil except with Allaah's help.",
+      "when": "Whenever stepping out of the home for work, school, or errands.",
+      "virtue": "Angels say: 'You shall be guided, your needs taken care of, you will be protected, and Shaytaan moves far away from you.' (Tirmizi)",
+      "cite": "Essential Duas Gr 3 #50 p. 42"
+    },
+    {
+      "id": "d15",
+      "num": 58,
+      "grade": 4,
+      "cat": "Travel & Daily",
+      "title": "Getting into a Vehicle",
+      "arabic": "بِسْمِ اللّٰهِ الْحَمْدُ لِلّٰهِ سُبْحَانَ الَّذِيْ سَخَّرَ لَنَا هٰذَا وَمَا كُنَّا لَهُ مُقْرِنِيْنَ وَإِنَّا إِلَىٰ رَبِّنَا لَمُنْقَلِبُوْنَ",
+      "translit": "Bismillaahil-hamdu lillaah, Subhaanal-ladhee sakh-khara lanaa haadhaa wa maa kunnaa lahoo muqrineen, wa innaa ilaa Rabbinaa lamunqaliboon",
+      "translation": "In the name of Allaah, all praise to Allaah. Glory be to Him who put this vehicle under our control though we could not control it; surely to our Sustainer we return.",
+      "when": "When sitting in a car, taxi, bus, or plane before starting.",
+      "virtue": "Safety and Barakah in daily commuting and travel. (Tirmizi Vol. 2 p. 182)",
+      "cite": "Essential Duas Gr 4 #58 p. 48"
+    },
+    {
+      "id": "d16",
+      "num": 62,
+      "grade": 4,
+      "cat": "Masjid & Salaah",
+      "title": "Dua-e-Qunoot (Witr Salaah)",
+      "arabic": "اَللّٰهُمَّ إِنَّا نَسْتَعِيْنُكَ وَنَسْتَغْفِرُكَ وَنُؤْمِنُ بِكَ وَنَتَوَكَّلُ عَلَيْكَ وَنُثْنِيْ عَلَيْكَ الْخَيْرَ وَنَشْكُرُكَ وَلَا نَكْفُرُكَ وَنَخْلَعُ وَنَتْرُكُ مَنْ يَّفْجُرُكَ ۝ اَللّٰهُمَّ إِيَّاكَ نَعْبُدُ وَلَكَ نُصَلِّيْ وَنَسْجُدُ وَإِلَيْكَ نَسْعَىٰ وَنَحْفِدُ وَنَرْجُوْا رَحْمَتَكَ وَنَخْشَىٰ عَذَابَكَ إِنَّ عَذَابَكَ بِالْكُفَّارِ مُلْحِقٌ",
+      "translit": "Allaahumma innaa nasta'eenuka wa nastaghfiruka wa nu'minu bika wa natawakkalu 'alayka wa nuthnee 'alaykal-khayr, wa nashkuruka wa laa nakfuruka wa nakhla'u wa natruku may-yafjuruk. Allaahumma iyyaaka na'budu wa laka nusallee wa nasjudu wa ilayka nas'aa wa nahfidu wa narjoo rahmataka wa nakhshaa 'adhaabaka inna 'adhaabaka bil-kuffaari mulhiq.",
+      "translation": "O Allaah, we seek Your help and forgiveness, believe in You, rely on You, praise You with all good, thank You and are not ungrateful, and cut off whoever disobeys You. O Allaah, You alone we worship, pray and prostrate to; to You we hasten, hoping for Your mercy and fearing Your punishment.",
+      "when": "In the 3rd rakaah of Witr Salaah after saying the extra Takbeer (Waajib in Hanafi Fiqh).",
+      "virtue": "Prescribed Hanafi Witr supplication. (Musannaf Ibn Abi Shaybah)",
+      "cite": "Essential Duas Gr 4 #62 pp. 51–52"
+    },
+    {
+      "id": "d17",
+      "num": 71,
+      "grade": 5,
+      "cat": "Distress & Protection",
+      "title": "When in Financial Difficulty / Debt",
+      "arabic": "اَللّٰهُمَّ اكْفِنِيْ بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِيْ بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+      "translit": "Allaahummak-finee bi-halaalika 'an haraamika wa aghninee bi-fadlika 'amman siwaak",
+      "translation": "O Allaah Ta'ala, suffice me with Your Halaal livelihood against Your Haraam, and enrich me by Your grace from needing anyone besides You.",
+      "when": "During financial pressure, debt, or seeking Halaal Rizq.",
+      "virtue": "Reported to bring Allaah's relief even for mountain-sized debt. (Tirmizi Vol. 2 p. 195)",
+      "cite": "Essential Duas Gr 5 #71 p. 61"
+    },
+    {
+      "id": "d18",
+      "num": 88,
+      "grade": 6,
+      "cat": "Daily & Home",
+      "title": "Leaving a Gathering (Kaffaarah of Majlis)",
+      "arabic": "سُبْحَانَ اللّٰهِ وَبِحَمْدِهِ سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ أَشْهَدُ أَنْ لَّا إِلٰهَ إِلَّا أَنْتَ أَسْتَغْفِرُكَ وَأَتُوْبُ إِلَيْكَ",
+      "translit": "Subhaanallaahi wa bi-hamdihi, Subhaanakallaahumma wa bi-hamdika ash-hadu al-laa ilaaha illaa Anta astaghfiruka wa atoobu ilayk",
+      "translation": "Glory be to Allaah with His praises. Glory be to You, O Allaah, with Your praises; I bear witness there is no God besides You; I beg Your forgiveness and repent to You.",
+      "when": "At the end of a meeting, class, or social gathering.",
+      "virtue": "Forgives idle talk or slips made during that gathering. (Abu Dawood p. 681)",
+      "cite": "Essential Duas Gr 6 #88 p. 77"
+    },
+    {
+      "id": "d19",
+      "num": 93,
+      "grade": 7,
+      "cat": "Distress & Protection",
+      "title": "Sayyidul Istighfaar (Chief of Forgiveness)",
+      "arabic": "اَللّٰهُمَّ أَنْتَ رَبِّيْ لَا إِلٰهَ إِلَّا أَنْتَ خَلَقْتَنِيْ وَأَنَا عَبْدُكَ وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ أَعُوْذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ أَبُوْءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوْءُ بِذَنْبِيْ فَاغْفِرْ لِيْ فَإِنَّهُ لَا يَغْفِرُ الذُّنُوْبَ إِلَّا أَنْتَ",
+      "translit": "Allaahumma Anta Rabbee laa ilaaha illaa Anta khalaqtanee wa ana 'abduka wa ana 'alaa 'ahdika wa wa'dika mastata'tu, a'oodhu bika min sharri maa sana'tu, aboo'u laka bi-ni'matika 'alayya wa aboo'u bi-dhanbee faghfir lee fa-innahoo laa yaghfirudh-dhunooba illaa Anta",
+      "translation": "O Allaah, You are my Cherisher, none is worthy of worship except You. You created me and I am Your servant, abiding by Your covenant as far as I can. I seek refuge from the evil I have done, acknowledge Your favours upon me and confess my sin; forgive me, for none forgives sins except You.",
+      "when": "Morning and evening with conviction.",
+      "virtue": "Whoever recites it sincerely in the morning or evening and passes away before the next enters Jannah. (Bukhaari Vol. 2 p. 933)",
+      "cite": "Essential Duas Gr 7 #93 pp. 86–87"
+    },
+    {
+      "id": "d20",
+      "num": 94,
+      "grade": 7,
+      "cat": "Distress & Protection",
+      "title": "Short Istikhaarah Dua (Alternative)",
+      "arabic": "اَللّٰهُمَّ خِرْ لِيْ وَاخْتَرْ لِيْ",
+      "translit": "Allaahumma khir lee wakhtar lee (11×)",
+      "translation": "O Allaah, please choose and select what is in my best interest and favour me with it.",
+      "when": "When seeking Allaah's guidance on a decision (alongside the full 2-rakaah Istikhaarah Dua #94 p. 88).",
+      "virtue": "Concise Masnoon Istikhaarah; remember a dream is not required — proceed with what feels sound. (Essential Duas pp. 88–90)",
+      "cite": "Essential Duas Gr 7 #94 pp. 88–90"
+    }
+  ],
+  "daily": [
+    {
+      "day": "Monday",
+      "focus": "Foundations of Purity & Opening Surah",
+      "tasks": [
+        {
+          "id": "mon-1",
+          "type": "Quran",
+          "mins": 7,
+          "title": "Practise Surah Al-Faatihah (Ayahs 1–4) with Sheikh Al-Husary",
+          "ref": "Quran Coach · Indo-Pak 13-Line"
+        },
+        {
+          "id": "mon-2",
+          "type": "Fiqh",
+          "mins": 6,
+          "title": "Master the 4 Faraaidh & 13 Sunnahs of Wudhu",
+          "ref": "Tas-heelul Fiqh L3 & L5"
+        },
+        {
+          "id": "mon-3",
+          "type": "Dua",
+          "mins": 4,
+          "title": "Memorise Dua After Wudhu (#42)",
+          "ref": "Essential Duas Gr 3 p. 36"
+        },
+        {
+          "id": "mon-4",
+          "type": "Revision",
+          "mins": 3,
+          "title": "Complete 3 quick Wudhu classification questions",
+          "ref": "Quizzes"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "focus": "Completing Wudhu & Building Salaah Focus",
+      "tasks": [
+        {
+          "id": "tue-1",
+          "type": "Quran",
+          "mins": 7,
+          "title": "Review Ayahs 1–4 & practise Al-Faatihah Ayahs 5–7",
+          "ref": "Quran Coach · Indo-Pak"
+        },
+        {
+          "id": "tue-2",
+          "type": "Fiqh",
+          "mins": 6,
+          "title": "Review Things That Break vs. Do Not Break Wudhu",
+          "ref": "Tas-heelul Fiqh L5 & L7"
+        },
+        {
+          "id": "tue-3",
+          "type": "Dua",
+          "mins": 4,
+          "title": "Practise Leaving the Home Dua (#50)",
+          "ref": "Essential Duas Gr 3 p. 42"
+        },
+        {
+          "id": "tue-4",
+          "type": "Revision",
+          "mins": 3,
+          "title": "Quick True/False check on Wudhu Masaail",
+          "ref": "Quizzes"
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "focus": "Salaah Pillars & Prophetic Character",
+      "tasks": [
+        {
+          "id": "wed-1",
+          "type": "Quran",
+          "mins": 7,
+          "title": "Practise Surah Al-Ikhlaas with Qalqalah focus",
+          "ref": "Quran Coach · Duroosil Quraan Bk 8"
+        },
+        {
+          "id": "wed-2",
+          "type": "Salaah",
+          "mins": 7,
+          "title": "Walk through Salaah Stages 1–6 (Takbeer to Faatihah)",
+          "ref": "Salaah Masterclass"
+        },
+        {
+          "id": "wed-3",
+          "type": "Akhlaaq",
+          "mins": 4,
+          "title": "Read Guarding the Tongue & Honesty",
+          "ref": "Tas-heelul Akhlaaq L4 & L6"
+        },
+        {
+          "id": "wed-4",
+          "type": "Revision",
+          "mins": 3,
+          "title": "Spaced revision of Monday's Dua After Wudhu",
+          "ref": "Dua Centre"
+        }
+      ]
+    },
+    {
+      "day": "Thursday",
+      "focus": "Core Creed & Salaah Completion",
+      "tasks": [
+        {
+          "id": "thu-1",
+          "type": "Quran",
+          "mins": 7,
+          "title": "Practise Surah Al-Asr (Ayahs 1–3) + Tafseer summary",
+          "ref": "Quran Coach · Duroosil Quraan Bk 8"
+        },
+        {
+          "id": "thu-2",
+          "type": "Salaah",
+          "mins": 7,
+          "title": "Walk through Ruku, Qaumah, Sajdah & Tashahhud",
+          "ref": "Salaah Masterclass"
+        },
+        {
+          "id": "thu-3",
+          "type": "Aqaaid",
+          "mins": 5,
+          "title": "Study the 7 Articles of Imaan & Imaan vs. Deeds",
+          "ref": "Tas-heelul Aqaa-id L4 & Bk 9"
+        },
+        {
+          "id": "thu-4",
+          "type": "Dua",
+          "mins": 3,
+          "title": "Practise Dua After Azaan (#39)",
+          "ref": "Essential Duas Gr 2 p. 32"
+        }
+      ]
+    },
+    {
+      "day": "Friday",
+      "focus": "Jumu'ah Preparation, Seerah & Durood",
+      "tasks": [
+        {
+          "id": "fri-1",
+          "type": "Fiqh",
+          "mins": 6,
+          "title": "Review Sunnah Ghusl for Jumu'ah & Masjid Aadaab",
+          "ref": "Tas-heelul Fiqh L4 & L11"
+        },
+        {
+          "id": "fri-2",
+          "type": "Seerah",
+          "mins": 7,
+          "title": "Read Makki Seerah: Cave of Hira to Mi'raaj",
+          "ref": "KZN Seerah Gr 5 & Taa-reekh L5"
+        },
+        {
+          "id": "fri-3",
+          "type": "Dua",
+          "mins": 4,
+          "title": "Recite Durood-e-Ibraaheem & Sayyidul Istighfaar",
+          "ref": "Essential Duas Gr 2 & Gr 7"
+        },
+        {
+          "id": "fri-4",
+          "type": "Quran",
+          "mins": 5,
+          "title": "Read first 10 ayahs of Surah Al-Kahf (Fri protection)",
+          "ref": "Aqaa-id L6 p. 86"
+        }
+      ]
+    },
+    {
+      "day": "Saturday",
+      "focus": "Practical Adult Fiqh & Weekly Assessment",
+      "tasks": [
+        {
+          "id": "sat-1",
+          "type": "Fiqh",
+          "mins": 7,
+          "title": "Review Sajdatus Sahw & Salaatul Musaafir (78 km)",
+          "ref": "Tas-heelul Fiqh L6 pp. 88, 172"
+        },
+        {
+          "id": "sat-2",
+          "type": "Quran",
+          "mins": 7,
+          "title": "Practise Surah An-Naas (Ayahs 1–6) with Ghunnah",
+          "ref": "Quran Coach · Indo-Pak"
+        },
+        {
+          "id": "sat-3",
+          "type": "Revision",
+          "mins": 6,
+          "title": "Take the 6-Mode Weekly Maktab Assessment",
+          "ref": "Quizzes"
+        }
+      ]
+    },
+    {
+      "day": "Sunday",
+      "focus": "Light Review, Family Duas & Reflection",
+      "tasks": [
+        {
+          "id": "sun-1",
+          "type": "Dua",
+          "mins": 5,
+          "title": "Review all memorised Duas due for spaced repetition",
+          "ref": "Dua Centre"
+        },
+        {
+          "id": "sun-2",
+          "type": "Seerah",
+          "mins": 6,
+          "title": "Read Islam in South Africa & Khulafaa Highlights",
+          "ref": "Taa-reekh L7 & Bk 11–12"
+        },
+        {
+          "id": "sun-3",
+          "type": "Akhlaaq",
+          "mins": 4,
+          "title": "Reflect on Rights of Parents & Neighbours",
+          "ref": "Tas-heelul Akhlaaq L5 & L6"
+        }
+      ]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "topic": "Wudhu",
+      "prompt": "According to the Hanafi Tas-heel curriculum, how much of the head is Fardh to wipe (Masah) during Wudhu?",
+      "options": [
+        "One-quarter (1/4) of the head",
+        "The entire head (Fardh)",
+        "Three strands of hair",
+        "Half of the head"
+      ],
+      "answer": 0,
+      "explain": "Wiping one-quarter (1/4) of the head once is Fardh, while wiping the entire head once is Sunnah.",
+      "cite": "Tas-heelul Fiqh Level 3 pp. 8, 13; Level 5 p. 22"
+    },
+    {
+      "id": "q2",
+      "type": "tf",
+      "topic": "Wudhu",
+      "prompt": "True or False: If blood appears on a wound during Wudhu but does NOT flow beyond the wound, your Wudhu is broken.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explain": "False. In Hanafi Fiqh, blood or pus only breaks Wudhu if it flows beyond the point of the wound.",
+      "cite": "Tas-heelul Fiqh Level 5 p. 34; Level 7 p. 40"
+    },
+    {
+      "id": "q3",
+      "type": "classify",
+      "topic": "Salaah",
+      "prompt": "Classify reciting Surah Al-Faatihah in Salaah according to the South African Hanafi curriculum:",
+      "options": [
+        "Fardh",
+        "Waajib",
+        "Sunnah",
+        "Mustahabb"
+      ],
+      "answer": 1,
+      "explain": "Reciting Qur'aan (min 1 long or 3 short ayahs) is Fardh, while specifically reciting Surah Al-Faatihah is Waajib — forgetting it requires Sajdatus Sahw.",
+      "cite": "Tas-heelul Fiqh Level 6 pp. 77, 84"
+    },
+    {
+      "id": "q4",
+      "type": "classify",
+      "topic": "Salaah",
+      "prompt": "Classify reciting Thanaa (Subhaanakallaahumma...) in the 1st rakaah after Takbeer-e-Tahreema:",
+      "options": [
+        "Fardh",
+        "Waajib",
+        "Sunnah",
+        "Mustahabb"
+      ],
+      "answer": 2,
+      "explain": "Reciting Thanaa softly in the first rakaah is a Sunnah act of Salaah.",
+      "cite": "Tas-heelul Fiqh Level 5 p. 62; Level 6 p. 93"
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "topic": "Salaah",
+      "prompt": "To perform Sajdatus Sahw, after Tashahhud in the final sitting you make Salaam to the ______ side only, then make two Sajdahs.",
+      "answerText": "right",
+      "hint": "One word: left or right?",
+      "explain": "In Hanafi Fiqh, Sajdatus Sahw begins with a single Salaam to the right, followed by 2 Sajdahs, then Tashahhud, Durood, Dua, and both Salaams.",
+      "cite": "Tas-heelul Fiqh Level 6 pp. 88–89"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "topic": "Fasting & Zakaah",
+      "prompt": "What is the Silver Nisaab threshold for Zakaat in the Tas-heelul Fiqh curriculum?",
+      "options": [
+        "87.48 grams",
+        "612.36 grams",
+        "500 grams",
+        "1,000 grams"
+      ],
+      "answer": 1,
+      "explain": "The Silver Nisaab is 612.36g (and Gold Nisaab is 87.48g). For mixed assets/cash, the silver threshold is used as it benefits the poor.",
+      "cite": "Tas-heelul Fiqh Level 7 p. 211; Book 8 p. 84"
+    },
+    {
+      "id": "q7",
+      "type": "match",
+      "topic": "Duas",
+      "prompt": "Match the Arabic dua 'اَللّٰهُمَّ افْتَحْ لِيْ أَبْوَابَ رَحْمَتِكَ' to its exact occasion & meaning:",
+      "options": [
+        "Entering the Masjid — Open for me the doors of Your mercy",
+        "Leaving the Masjid — I seek from You Your bounty",
+        "Entering the Home — Blessings of entering and leaving",
+        "After Wudhu — Make me of the purified ones"
+      ],
+      "answer": 0,
+      "explain": "Recited when stepping into the Masjid with the right foot: 'O Allaah, open for me the doors of Your mercy.'",
+      "cite": "Essential Duas for Muslims Gr 3 #43 p. 37"
+    },
+    {
+      "id": "q8",
+      "type": "order",
+      "topic": "Ghusl",
+      "prompt": "Put the 4 key steps of the Sunnah Ghusl in the correct sequence:",
+      "items": [
+        "Make Niyyah & wash hands to wrists",
+        "Wash private parts & any impurity",
+        "Perform a complete Wudhu",
+        "Pour water 3× over head, right shoulder, then left shoulder"
+      ],
+      "explain": "Starting with Niyyah, hands, Istinjaa, full Wudhu, and then washing head → right → left shoulder 3× completes the Sunnah Ghusl.",
+      "cite": "Tas-heelul Fiqh Level 3 pp. 32–35; Level 4 p. 18"
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "topic": "Aqaaid",
+      "prompt": "According to Tas-heelul Aqaa-id Book 8, what is the ruling on neglecting a Sunnah (like Miswaak) versus DENYING that it is a Sunnah?",
+      "options": [
+        "Both are identical minor sins",
+        "Neglecting is a shortcoming/sin, while denying an established essential of Deen leads to Kufr",
+        "Neither carries any ruling",
+        "Only Fardh acts are part of Dhururiyaat-e-Deen"
+      ],
+      "answer": 1,
+      "explain": "Dhururiyaat-e-Deen includes believing in all established Faraa'idh, Waajibaat, Sunan, and Haraam. Neglecting an act does not negate Imaan, whereas denying it is part of Deen does.",
+      "cite": "Tas-heelul Aqaa-id Book 8 Lesson 6 p. 23"
+    },
+    {
+      "id": "q10",
+      "type": "tf",
+      "topic": "Salaah",
+      "prompt": "True or False: In Hanafi Fiqh, a traveller (Musaafir) intending to travel 78 km or more and stay for fewer than 15 days must shorten 4-rakaah Fardh prayers to 2 rakaats (Qasr).",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explain": "True. Performing Qasr (2 rakaats for Zuhr, Asr, and Ishaa Fardh) is Waajib for a Hanafi Musaafir once past the city boundary.",
+      "cite": "Tas-heelul Fiqh Level 6 pp. 172–173"
+    }
+  ],
+  "bookDetails": {
+    "Tas-heelul Fiqh Level 1": {
+      "intro": "Defines Fiqh as the rules and regulations outlining the method of worship and obedience; cites Hadith ('Whenever Allaah desires good for a person, He grants him deep understanding of the deen') and names the four great Imaams: Imaam Aboo Haneefah, Imaam Shaafi'ee, Imaam Maalik, and Imaam Ahmad bin Hambal (p. 5).",
+      "relatedModules": [
+        "wudhu",
+        "ghusl-tayammum"
+      ],
+      "lessons": [
+        {
+          "title": "Theme 1: Istinjaa & Toilet Etiquette",
+          "pages": "pp. 6–16 (Lessons 1–10)",
+          "points": [
+            "Istinjaa means cleaning oneself after passing urine or stool, taking care not to splash urine or soil body or clothes (p. 6).",
+            "Read the du'aa before entering the toilet (L1, p. 7) and enter with the left foot (L2, p. 8).",
+            "Always sit when urinating and ensure urine or stool does not dirty the body or clothes (L3–L4, pp. 9–10).",
+            "Use the left hand to clean yourself with water and mud pieces or toilet paper (L5–L6, pp. 11–12).",
+            "Leave the toilet with the right foot and read the du'aa after leaving (L7–L8, pp. 13–14)."
+          ]
+        },
+        {
+          "title": "Theme 2: Keeping the Body Clean",
+          "pages": "pp. 17–23 (Lessons 11–16)",
+          "points": [
+            "Allaah Ta'ala loves those who are clean; Shaytaan likes those who are dirty (p. 17).",
+            "Bathe regularly using soap and water, cleaning each part properly (L11–L12, pp. 18–19).",
+            "Rinse the body thoroughly with clean water and never waste water (L13–L14, pp. 20–21)."
+          ]
+        },
+        {
+          "title": "Theme 3: Clean Habits (Miswaak, Nails & Hands)",
+          "pages": "pp. 24–32 (Lessons 17–24)",
+          "points": [
+            "Wash hands upon waking up, and before and after eating (L17–L18, pp. 25–26).",
+            "Keep teeth clean using a Miswaak or brushing regularly (L19, p. 27).",
+            "Cut nails regularly, comb hair neatly, and clean the nose with tissues or handkerchiefs (L20–L22, pp. 28–30)."
+          ]
+        },
+        {
+          "title": "Theme 4: Surroundings of a Muslim",
+          "pages": "pp. 33–40 (Lessons 25–31)",
+          "points": [
+            "Keep the Masjid, school, home, parks, and water sources clean (p. 33).",
+            "Always throw litter in a bin and never throw rubbish into a river or dam (L25–L26, pp. 34–35).",
+            "Keep your room and home tidy, always flush and leave the toilet clean, and pick up dirt or papers around you (L27–L29, pp. 36–38)."
+          ]
+        }
+      ]
+    },
+    "Tas-heelut Taa-reekh Level 1": {
+      "intro": "Introduction to History (p. 5): Allaah revealed the Qur'aan as the final guide to mankind, including stories of past nations and Prophets. Allaah says: 'Verily there is a lesson for people of intelligence in their stories' (Surah Yoosuf, Juz 13). History strengthens our faith in Allaah's mercy and reminds us of His wrath.",
+      "relatedModules": [
+        "seerah-prophets"
+      ],
+      "lessons": [
+        {
+          "title": "Lesson 1: Aadam (Alayhis Salaam)",
+          "pages": "pp. 6–9",
+          "keywords": [
+            "Aadam",
+            "created",
+            "rib",
+            "Hawwaa",
+            "command"
+          ],
+          "points": [
+            "Aadam (AS) was the first man created by Allaah Ta'ala from clay.",
+            "Allaah taught Aadam (AS) the names and benefits of all things in nature.",
+            "Allaah commanded the angels to make sajdah to Aadam (AS); Shaytaan disobeyed and refused.",
+            "Hawwaa (RA) was Aadam's wife, created from his left rib; they lived together in Jannah for a long time."
+          ]
+        },
+        {
+          "title": "Lesson 2: Aadam (Alayhis Salaam) on Earth",
+          "pages": "pp. 10–13",
+          "keywords": [
+            "jannah",
+            "forgave",
+            "tricked",
+            "Shaytaan",
+            "earth"
+          ],
+          "points": [
+            "Allaah told Aadam (AS) and Hawwaa (RA) they could eat from all trees of Jannah except one.",
+            "Shaytaan tricked them into eating from that tree; they begged for Allaah's forgiveness.",
+            "Allaah forgave them for their mistake, but sent them — and Shaytaan — to live on earth.",
+            "Aadam (AS) was the first man and the first Nabee of Allaah Ta'ala; a Nabee is sent to guide people to the straight path."
+          ]
+        },
+        {
+          "title": "Lesson 3: Nooh (Alayhis Salaam)",
+          "pages": "pp. 14–17",
+          "keywords": [
+            "elders",
+            "proud",
+            "invited",
+            "punish"
+          ],
+          "points": [
+            "The people of Nooh (AS) worshipped idols of elders who had passed away and were sinful, unjust, and cruel.",
+            "Nooh (AS) invited his people for 950 years to the worship of Allaah Ta'ala.",
+            "The humble people obeyed his teachings, while the proud called him a liar; his wife and son also refused.",
+            "After 950 years of calling them, Nooh (AS) asked Allaah Ta'ala to punish them."
+          ]
+        },
+        {
+          "title": "Lesson 4: The Building of the Ark",
+          "pages": "pp. 18–21",
+          "keywords": [
+            "ark",
+            "drowned",
+            "flood",
+            "saved"
+          ],
+          "points": [
+            "Allaah accepted the du'aa of Nooh (AS) and instructed him to build an ark; people mocked him while he built it.",
+            "Allaah ordered him to place a pair (male and female) of every living creature on the ship.",
+            "82 believers joined Nooh (AS) on the ark; his wife and son refused to board.",
+            "Allaah brought a great flood in which all living things outside drowned; only Nooh (AS) and those on the ship were saved."
+          ]
+        },
+        {
+          "title": "Lesson 5: Ibraaheem (Alayhis Salaam)",
+          "pages": "pp. 22–25",
+          "keywords": [
+            "Ibraaheem",
+            "idols",
+            "worshipped",
+            "temple"
+          ],
+          "points": [
+            "People worshipped idols, stars, the moon, and the sun; Ibraaheem's father Aazar made and sold idols.",
+            "Ibraaheem (AS) worshipped only One Allaah and one day broke all the idols in the temple.",
+            "He was brought before King Namrood and thrown into a huge fire.",
+            "Allaah Ta'ala ordered the fire to become cool and safe for Ibraaheem (AS)."
+          ]
+        },
+        {
+          "title": "Lesson 6: The Sacrifice of Ibraaheem (Alayhis Salaam)",
+          "pages": "pp. 26–29",
+          "keywords": [
+            "kaabah",
+            "Eedul-adhaa",
+            "Ismaaeel",
+            "ram",
+            "makkah",
+            "Haajirah"
+          ],
+          "points": [
+            "Ibraaheem (AS) was 86 years old when his son Ismaa'eel (AS) was born, and left him with his mother Haajirah (RA) in the barren valley of Makkah.",
+            "Allaah ordered Ibraaheem (AS) to sacrifice Ismaa'eel (AS); Ismaa'eel (AS) replied: 'O my beloved father! Do as you are commanded. You will Inshaa Allaah find me from among the patient.'",
+            "Allaah saved Ismaa'eel (AS) and sent a ram to be slaughtered in his place — commemorated during Eedul-Adhaa.",
+            "Ibraaheem (AS) and Ismaa'eel (AS) later built the Ka'bah in Makkah."
+          ]
+        },
+        {
+          "title": "Lesson 7: Yoosuf (Alayhis Salaam)",
+          "pages": "pp. 30–33",
+          "keywords": [
+            "Yaaqoob",
+            "slave",
+            "threw",
+            "well",
+            "Yoosuf",
+            "pious"
+          ],
+          "points": [
+            "Yaaqoob (AS) had twelve sons; Yoosuf (AS) was his most loved son — handsome, pious, and clever.",
+            "His jealous brothers threw him into a well; travellers found him and sold him as a slave in Egypt.",
+            "A master bought him and treated him as his own son, until the master's wife falsely blamed him and had him sent to jail.",
+            "In prison, Yoosuf (AS) was respected by the other prisoners for his piety and kindness."
+          ]
+        },
+        {
+          "title": "Lesson 8: Yoosuf (Alayhis Salaam) in Egypt",
+          "pages": "pp. 34–37",
+          "keywords": [
+            "Egypt",
+            "minister",
+            "forgave",
+            "dreams",
+            "drought"
+          ],
+          "points": [
+            "Yoosuf (AS) was well known for interpreting dreams; the king called him from jail to explain his dream, freed him, and made him a minister.",
+            "During a severe drought, his brothers travelled to Egypt for food without recognising him.",
+            "Yoosuf (AS) treated them kindly, gave them food, and later forgave them for the wrong they had done to him."
+          ]
+        },
+        {
+          "title": "Lesson 9: Nabee Muhammad ﷺ — Birth",
+          "pages": "pp. 38–41",
+          "keywords": [
+            "Muhammad",
+            "Aaminah",
+            "Haleemah",
+            "Abdul Muttalib",
+            "Abdullaah"
+          ],
+          "points": [
+            "Nabee Muhammad ﷺ was born in Makkah; his father was Abdullaah (son of Abdul Muttalib) and his mother was Aaminah.",
+            "Haleemah Sa'diyyah (RA) took him to the countryside and cared for him for four years.",
+            "His father Abdullaah passed away before his birth, and his mother Aaminah passed away when he was six years old."
+          ]
+        },
+        {
+          "title": "Lesson 10: Nabee Muhammad ﷺ — Childhood",
+          "pages": "pp. 42–45",
+          "keywords": [
+            "grandfather",
+            "polite",
+            "care"
+          ],
+          "points": [
+            "His grandfather Abdul Muttalib cared for him after his mother Aaminah passed away.",
+            "Nabee Muhammad ﷺ was obedient, polite, never told lies or used bad language, and never fought or quarrelled.",
+            "He helped in the house, looked after sheep, and was loved by everyone who came to know him."
+          ]
+        },
+        {
+          "title": "Lesson 11: Nabee Muhammad ﷺ — Character",
+          "pages": "pp. 46–49",
+          "keywords": [
+            "shared",
+            "Al-Ameen",
+            "honesty",
+            "respected"
+          ],
+          "points": [
+            "From a very young age he showed special kindness to everyone, even animals, always shared, and helped the weak and the old.",
+            "The people of Makkah respected him for his honesty and left their goods with him for safekeeping.",
+            "He was known as Al-Ameen — 'The one who is trusted'."
+          ]
+        }
+      ]
+    },
+    "Tas-heelul Aqaa-id Level 1": {
+      "intro": "Introduces foundational Islamic beliefs (Aqaa'id) with Hadith on Imaan, loving Nabee Muhammad ﷺ, and holding firmly to the beliefs of the Sahaabah (RA).",
+      "relatedModules": [
+        "aqaaid-core"
+      ],
+      "lessons": [
+        {
+          "title": "Lesson 1: Tawheed — Allaah is One",
+          "pages": "pp. 6–11",
+          "points": [
+            "Story of Sayyidina Bilal (RA) remaining firm under Umayyah's torture saying 'Ahad, Ahad (Allaah is One!)', freed by Aboo Bakr (RA), first muezzin of Islaam.",
+            "10 foundational Tawheed points (p. 8): Allaah is One Creator, Greatest, Most Powerful, needs no help, no food/drink, no children, no parents, no partner, not born, eternal, and alone worthy of worship."
+          ]
+        },
+        {
+          "title": "Lessons 2–4: Al-Aleem, Al-Baseer & As-Samee'",
+          "pages": "pp. 12–29",
+          "points": [
+            "Al-Aleem (All-Knowing): Story of Sayyidina Umar (RA) and the milk-seller's daughter who refused to dilute milk because Allaah knows all (pp. 12–17).",
+            "Al-Baseer (All-Seeing) and As-Samee' (All-Hearing): Allaah sees and hears everything at all times, in secret and in public."
+          ]
+        },
+        {
+          "title": "Lessons 5–6: Al-Wadood, Ar-Raheem & Final Messenger ﷺ",
+          "pages": "pp. 30–47",
+          "points": [
+            "Al-Wadood (Most Loving) and Ar-Raheem (Most Merciful): Allaah's love and mercy toward His creation (pp. 30–41).",
+            "Nabee Muhammad ﷺ is the final Messenger of Allaah Ta'ala (pp. 42–47)."
+          ]
+        }
+      ]
+    },
+    "Tas-heelul Akhlaaq Level 1": {
+      "intro": "Introduces everyday Islamic manners and character (Akhlaaq wal Aadaab) at home, in the classroom, and when eating and drinking. (Note: Lesson 4 'My speech', pp. 12–13, was omitted in the uploaded scan.)",
+      "relatedModules": [
+        "akhlaaq-daily"
+      ],
+      "lessons": [
+        {
+          "title": "Lessons 1–3: Classroom, Home & A Good Muslim",
+          "pages": "pp. 6–11",
+          "points": [
+            "Respecting teachers, classmates, and classroom property (pp. 6–7).",
+            "Obedience, kindness, and helpfulness at home — Story of Humairah (pp. 8–9).",
+            "Qualities of a good Muslim — Story of Abdullaah (pp. 10–11)."
+          ]
+        },
+        {
+          "title": "Lessons 5–7: Give & Take, Eating & Drinking Habits",
+          "pages": "pp. 14–21",
+          "points": [
+            "Generosity and sharing — People of Madeenah (pp. 14–15).",
+            "Sunnah eating etiquette — Ansaar guest story (pp. 16–17).",
+            "Sunnah drinking habits (sitting, right hand, 3 breaths, Alhamdulillaah) — Aboo Hurairah (RA) milk miracle (pp. 18–21)."
+          ]
+        }
+      ]
+    }
+  }
+}
